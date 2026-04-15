@@ -1,0 +1,3170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PM Exam Notes , Complete Study Guide</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+  :root {
+    --ink: #181d26;
+    --paper: #ffffff;
+    --accent: #1b61c9;
+    --accent-hover: #154fa6;
+    --accent-light: rgba(27,97,201,0.08);
+    --accent-medium: rgba(27,97,201,0.12);
+    --gold: #1b61c9;
+    --teal: #1b61c9;
+    --lavender: #1b61c9;
+    --mint: #1b61c9;
+    --muted: rgba(4,14,32,0.55);
+    --weak: rgba(4,14,32,0.69);
+    --card: #ffffff;
+    --border: #e0e2e6;
+    --border-light: #eef0f3;
+    --highlight: rgba(27,97,201,0.06);
+    --surface: #f8fafc;
+    --surface-warm: #f5f7fa;
+    --shadow-sm: rgba(0,0,0,0.06) 0px 0px 0px 0.5px inset, rgba(0,0,0,0.08) 0px 1px 2px;
+    --shadow-md: rgba(0,0,0,0.32) 0px 0px 1px, rgba(0,0,0,0.08) 0px 0px 2px, rgba(45,127,249,0.28) 0px 1px 3px, rgba(0,0,0,0.06) 0px 0px 0px 0.5px inset;
+    --shadow-lg: rgba(15,48,106,0.05) 0px 0px 20px, rgba(0,0,0,0.08) 0px 4px 16px;
+    --radius: 16px;
+    --radius-sm: 12px;
+    --radius-xs: 8px;
+    --nav-bg: rgba(255,255,255,0.92);
+    --code-bg: #f5f7fa;
+    --tr-even: #fafbfc;
+    --tr-hover: rgba(27,97,201,0.04);
+    --callout-red-bg: #fef7f7;
+    --callout-teal-bg: #f0f9ff;
+    --callout-gold-bg: #fffbf0;
+    --callout-lav-bg: #f5f3ff;
+    --mcq-bg: #fafbfc;
+    --correct-bg: #ecfdf5;
+    --correct-fg: #047857;
+    --wrong-fg: #9ca3af;
+    --body-text: #333333;
+  }
+
+  [data-theme="dark"] {
+    --ink: #e4e4e7;
+    --paper: #111114;
+    --accent: #4a9eed;
+    --accent-hover: #3b8de0;
+    --accent-light: rgba(74,158,237,0.1);
+    --accent-medium: rgba(74,158,237,0.15);
+    --muted: rgba(228,228,231,0.45);
+    --weak: rgba(228,228,231,0.6);
+    --card: #1a1a1f;
+    --border: #2a2a30;
+    --border-light: #222228;
+    --highlight: rgba(74,158,237,0.08);
+    --surface: #161619;
+    --surface-warm: #1e1e22;
+    --shadow-sm: rgba(0,0,0,0.3) 0px 1px 2px;
+    --shadow-md: rgba(0,0,0,0.5) 0px 2px 8px;
+    --shadow-lg: rgba(0,0,0,0.6) 0px 8px 24px;
+    --nav-bg: rgba(17,17,20,0.92);
+    --code-bg: #1e1e22;
+    --tr-even: #161619;
+    --tr-hover: rgba(74,158,237,0.06);
+    --callout-red-bg: #1c1517;
+    --callout-teal-bg: #121a1e;
+    --callout-gold-bg: #1c1a14;
+    --callout-lav-bg: #1a161f;
+    --mcq-bg: #161619;
+    --correct-bg: #0f1f18;
+    --correct-fg: #34d399;
+    --wrong-fg: #6b7280;
+    --body-text: #a1a1aa;
+  }
+  [data-theme="dark"] .cover { background: #0a0a0d; }
+  [data-theme="dark"] .toc { background: #0a0a0d; }
+  [data-theme="dark"] .formula { background: #1a1a1f; }
+  [data-theme="dark"] .takeaway { background: #1a1a1f; }
+  [data-theme="dark"] .flow-step { background: #1a1a1f; }
+  [data-theme="dark"] th { background: #1a1a1f; color: var(--accent); }
+  [data-theme="dark"] .callout.teal { border-color: #0891b2; background: #121a1e; }
+  [data-theme="dark"] .callout.gold { border-color: #d97706; background: #1c1a14; }
+  [data-theme="dark"] .callout.lavender { border-color: #7c3aed; background: #1a161f; }
+  [data-theme="dark"] .search-overlay { background: rgba(0,0,0,0.7); }
+  [data-theme="dark"] .search-modal { background: #1a1a1f; border-color: #2a2a30; }
+  [data-theme="dark"] .search-input-wrap { border-color: #2a2a30; }
+  [data-theme="dark"] .search-input { color: #e4e4e7; }
+  [data-theme="dark"] .search-input::placeholder { color: #6b6b75; }
+  [data-theme="dark"] .search-result-item { color: #e4e4e7; }
+  [data-theme="dark"] .search-result-item:hover { background: #222228; }
+  [data-theme="dark"] .search-result-item .result-preview { color: #8b8b95; }
+  [data-theme="dark"] .search-result-item mark { background: rgba(74,158,237,0.2); }
+  [data-theme="dark"] .search-empty { color: #6b6b75; }
+  [data-theme="dark"] .mcq { background: #1a1a1f; border-color: #2a2a30; }
+  [data-theme="dark"] .mcq-options li { color: #a1a1aa; }
+  [data-theme="dark"] .mcq-options li::before { border-color: #3a3a42; }
+  [data-theme="dark"] .mcq-options li:hover { background: #222228; border-color: #3a3a42; }
+  [data-theme="dark"] .mcq-options li.selected { background: rgba(74,158,237,0.1); border-color: var(--accent); }
+  [data-theme="dark"] .mcq-options li.selected::before { background: var(--accent); border-color: var(--accent); }
+  [data-theme="dark"] .mcq.revealed .mcq-options li.correct { background: #0f1f18; color: #34d399; border-color: #1a3a2a; }
+  [data-theme="dark"] .mcq.revealed .mcq-options li.correct::before { background: #34d399; border-color: #34d399; }
+  [data-theme="dark"] .mcq.revealed .mcq-options li.selected.wrong { background: #1f1215; border-color: #3a1a1a; }
+  [data-theme="dark"] .mcq.revealed .mcq-options li.selected.wrong::before { background: #ef4444; border-color: #ef4444; }
+  [data-theme="dark"] .mcq-ans { background: #0f1f18; color: #34d399; }
+  [data-theme="dark"] .mcq-reveal-btn { background: #1a1a1f; border-color: #2a2a30; color: #a1a1aa; }
+  [data-theme="dark"] .mcq-reveal-btn:hover { border-color: var(--accent); color: var(--accent); background: rgba(74,158,237,0.08); }
+  [data-theme="dark"] .mcq-score-summary { background: #1a1a1f; border-color: #2a2a30; }
+  [data-theme="dark"] .mcq-reset-btn { background: var(--accent); color: white; }
+  [data-theme="dark"] .section-done-btn { background: #1a1a1f; border-color: #2a2a30; color: #a1a1aa; }
+  [data-theme="dark"] .section-done-btn:hover { border-color: var(--accent); color: var(--accent); background: rgba(74,158,237,0.08); }
+  [data-theme="dark"] .section-done-btn.done { background: var(--accent); border-color: var(--accent); color: white; }
+  [data-theme="dark"] .session-header { background: #111114; }
+  [data-theme="dark"] .search-trigger { background: #1a1a1f; border-color: #2a2a30; }
+  [data-theme="dark"] .search-trigger kbd { background: #222228; border-color: #3a3a42; color: #a1a1aa; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', -apple-system, system-ui, 'Segoe UI', Roboto, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.35;
+    font-size: 16px;
+    letter-spacing: 0.08px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* SCROLL PROGRESS */
+  .scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    background: var(--accent);
+    z-index: 1000;
+    width: 0%;
+    transition: width 0.1s linear;
+  }
+
+  /* COVER */
+  .cover {
+    background: var(--ink);
+    color: white;
+    padding: 72px 48px 52px;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content: '';
+    position: absolute;
+    top: -120px; right: -80px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(27,97,201,0.2) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .cover::after {
+    content: '';
+    position: absolute;
+    bottom: -150px; left: -60px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(27,97,201,0.1) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .cover-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+    z-index: 2;
+  }
+  .cover-controls {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+  .cover-controls button {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: rgba(255,255,255,0.8);
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+  }
+  .cover-controls button:hover {
+    background: rgba(255,255,255,0.2);
+    color: white;
+  }
+  .cover-tag {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.18px;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 16px;
+  }
+  .cover h1 {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(36px, 5vw, 48px);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: normal;
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 2;
+  }
+  .cover p {
+    color: rgba(255,255,255,0.55);
+    font-size: 16px;
+    max-width: 520px;
+    line-height: 1.5;
+    position: relative;
+    z-index: 2;
+    letter-spacing: 0.08px;
+  }
+  .cover-sessions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 32px;
+    position: relative;
+    z-index: 2;
+  }
+  .cover-sessions span {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 4px 12px;
+    border-radius: var(--radius-sm);
+    font-size: 12px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    color: rgba(255,255,255,0.6);
+    transition: all 0.2s;
+    letter-spacing: 0.07px;
+  }
+  .cover-sessions span:hover {
+    background: rgba(255,255,255,0.15);
+    color: white;
+    transform: translateY(-1px);
+  }
+
+  /* STUDY PROGRESS BAR */
+  .study-progress-bar {
+    margin-top: 28px;
+    position: relative;
+    z-index: 2;
+  }
+  .study-progress-bar .label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.5);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .study-progress-track {
+    height: 4px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .study-progress-fill {
+    height: 100%;
+    background: var(--accent);
+    border-radius: 4px;
+    transition: width 0.5s ease;
+    width: 0%;
+  }
+
+  /* TOC */
+  .toc {
+    background: var(--ink);
+    color: white;
+    padding: 28px 48px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .toc h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.28px;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 16px;
+    text-transform: uppercase;
+  }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 4px 32px;
+  }
+  .toc a {
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    font-size: 13px;
+    padding: 5px 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    border-radius: var(--radius-xs);
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: 0.07px;
+  }
+  .toc a:hover {
+    color: white;
+    background: rgba(255,255,255,0.06);
+  }
+  .toc a span.num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--accent);
+    min-width: 20px;
+  }
+  .toc a .check {
+    margin-left: auto;
+    font-size: 14px;
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .toc a.studied .check {
+    opacity: 1;
+    color: var(--accent);
+  }
+
+  /* MAIN */
+  main { max-width: 940px; margin: 0 auto; padding: 48px 32px 80px; }
+
+  /* SESSION HEADER */
+  .session {
+    margin-bottom: 56px;
+    scroll-margin-top: 80px;
+  }
+  .session-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 28px;
+    padding-bottom: 16px;
+    padding-top: 16px;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 42px;
+    z-index: 50;
+    background: var(--paper);
+    transition: background 0.3s;
+  }
+  .session-num {
+    font-family: 'Inter', sans-serif;
+    font-size: 44px;
+    font-weight: 400;
+    color: var(--border);
+    line-height: 1;
+    min-width: 56px;
+    margin-top: -2px;
+  }
+  .session-title-block { flex: 1; }
+  .session-title-block h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--ink);
+    line-height: 1.2;
+    letter-spacing: normal;
+  }
+  .session-title-block .subtitle {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 0.14px;
+    font-weight: 400;
+  }
+  .section-done-btn {
+    background: white;
+    border: 1px solid var(--border);
+    color: var(--weak);
+    padding: 6px 16px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+    letter-spacing: 0.08px;
+    flex-shrink: 0;
+    align-self: center;
+  }
+  .section-done-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    box-shadow: var(--shadow-sm);
+  }
+  .section-done-btn.done {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: white;
+  }
+
+  /* CONTENT BLOCKS */
+  .topic {
+    margin-bottom: 28px;
+    animation: fadeSlideIn 0.4s ease both;
+  }
+  .topic h3 {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.28px;
+    color: var(--accent);
+    margin-bottom: 12px;
+    font-family: 'Inter', sans-serif;
+  }
+  .topic h4 {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--ink);
+    margin: 14px 0 6px;
+    letter-spacing: 0.08px;
+  }
+  .topic p { margin-bottom: 10px; color: var(--body-text); line-height: 1.55; letter-spacing: 0.08px; }
+  .topic ul, .topic ol {
+    padding-left: 20px;
+    color: var(--body-text);
+  }
+  .topic li { margin-bottom: 5px; line-height: 1.55; letter-spacing: 0.08px; }
+  .topic li::marker { color: var(--accent); }
+
+  /* CARDS */
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+    margin: 14px 0;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    position: relative;
+    transition: all 0.2s;
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: transparent;
+  }
+  .card::before { display: none; }
+  .card-title {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.14px;
+    color: var(--weak);
+    margin-bottom: 8px;
+    font-family: 'Inter', sans-serif;
+  }
+  .card-body {
+    font-size: 14px;
+    color: var(--body-text);
+    line-height: 1.5;
+    letter-spacing: 0.07px;
+  }
+
+  /* TABLE */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 14px 0;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    letter-spacing: 0.07px;
+  }
+  th {
+    background: var(--surface);
+    color: var(--ink);
+    padding: 10px 14px;
+    text-align: left;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.14px;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--border);
+  }
+  td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border-light);
+    color: var(--body-text);
+    vertical-align: top;
+  }
+  tr:nth-child(even) td { background: var(--tr-even); }
+  tr:hover td { background: var(--tr-hover); }
+
+  /* FORMULA */
+  .formula {
+    background: var(--ink);
+    color: white;
+    padding: 18px 22px;
+    border-radius: var(--radius);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    margin: 14px 0;
+    letter-spacing: 0.08px;
+    line-height: 1.7;
+  }
+  .formula .label {
+    font-size: 11px;
+    color: rgba(255,255,255,0.45);
+    letter-spacing: 0.14px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+
+  /* CALLOUT */
+  .callout {
+    border-left: 3px solid var(--accent);
+    background: var(--accent-light);
+    padding: 14px 18px;
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    margin: 14px 0;
+    font-size: 14px;
+    color: var(--body-text);
+    line-height: 1.55;
+    letter-spacing: 0.08px;
+  }
+  .callout.teal { border-color: #0891b2; background: #f0f9ff; }
+  .callout.gold { border-color: #d97706; background: #fffbf0; }
+  .callout.lavender { border-color: #7c3aed; background: #f5f3ff; }
+  .callout strong { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.14px; margin-bottom: 4px; color: var(--ink); font-family: 'Inter', sans-serif; font-weight: 600; }
+
+  /* MCQ */
+  .mcq {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    margin: 16px 0;
+    transition: all 0.2s;
+  }
+  .mcq:hover { box-shadow: var(--shadow-sm); }
+  .mcq-q {
+    font-weight: 500;
+    margin-bottom: 14px;
+    font-size: 15px;
+    color: var(--ink);
+    letter-spacing: 0.08px;
+    line-height: 1.45;
+  }
+  .mcq-options {
+    list-style: none;
+    padding: 0;
+  }
+  .mcq-options li {
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-bottom: 4px;
+    font-size: 13.5px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0.2s;
+    color: var(--body-text);
+    position: relative;
+    padding-left: 36px;
+  }
+  .mcq-options li::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 2px solid var(--border);
+    transition: all 0.2s;
+  }
+  .mcq-options li:hover {
+    background: var(--surface);
+    border-color: var(--border);
+  }
+  .mcq-options li.selected {
+    border-color: var(--accent);
+    background: var(--accent-light);
+  }
+  .mcq-options li.selected::before {
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+  .mcq.revealed .mcq-options li.correct {
+    background: var(--correct-bg);
+    color: var(--correct-fg);
+    font-weight: 600;
+    border-color: #a7f3d0;
+  }
+  .mcq.revealed .mcq-options li.correct::before {
+    background: var(--correct-fg);
+    border-color: var(--correct-fg);
+  }
+  .mcq.revealed .mcq-options li.wrong {
+    color: var(--wrong-fg);
+    opacity: 0.6;
+  }
+  .mcq.revealed .mcq-options li.selected.wrong {
+    border-color: var(--accent);
+    background: var(--callout-red-bg);
+    opacity: 1;
+  }
+  .mcq.revealed .mcq-options li.selected.wrong::before {
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+  .mcq.revealed .mcq-options li { cursor: default; }
+  .mcq-ans {
+    margin-top: 10px;
+    font-size: 12.5px;
+    color: var(--correct-fg);
+    background: var(--correct-bg);
+    padding: 10px 14px;
+    border-radius: 6px;
+    display: none;
+    animation: fadeSlideIn 0.3s ease;
+    line-height: 1.6;
+  }
+  .mcq.revealed .mcq-ans { display: block; }
+  .mcq-reveal-btn {
+    margin-top: 12px;
+    background: white;
+    border: 1px solid var(--border);
+    color: var(--weak);
+    padding: 8px 20px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    letter-spacing: 0.08px;
+  }
+  .mcq-reveal-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    box-shadow: var(--shadow-sm);
+  }
+  .mcq.revealed .mcq-reveal-btn { display: none; }
+  .mcq-score-summary {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    margin: 24px 0;
+    text-align: center;
+    display: none;
+  }
+  .mcq-score-summary.visible { display: block; animation: fadeSlideIn 0.4s ease; }
+  .mcq-score-summary .score-num {
+    font-family: 'Inter', sans-serif;
+    font-size: 48px;
+    font-weight: 400;
+    color: var(--ink);
+  }
+  .mcq-score-summary .score-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+  .mcq-reset-btn {
+    margin-top: 12px;
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    letter-spacing: 0.08px;
+  }
+  .mcq-reset-btn:hover { background: var(--accent-hover); }
+
+  /* DIVIDER */
+  .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 48px 0;
+  }
+
+  /* TAGS */
+  .tag {
+    display: inline-block;
+    background: var(--surface);
+    color: var(--body-text);
+    padding: 2px 8px;
+    border-radius: var(--radius-xs);
+    font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    margin: 2px;
+    border: 1px solid var(--border-light);
+  }
+  .tag.red { background: #fef2f2; color: #dc2626; }
+  .tag.blue { background: #eff6ff; color: var(--accent); }
+  .tag.green { background: var(--correct-bg); color: var(--correct-fg); }
+
+  /* KEY TAKEAWAY */
+  .takeaway {
+    background: var(--ink);
+    color: white;
+    padding: 16px 20px 16px 40px;
+    border-radius: var(--radius);
+    margin: 16px 0;
+    font-size: 14px;
+    position: relative;
+    line-height: 1.55;
+    letter-spacing: 0.08px;
+  }
+  .takeaway::before {
+    content: '\2605';
+    position: absolute;
+    left: 14px;
+    top: 17px;
+    color: rgba(255,255,255,0.4);
+    font-size: 13px;
+  }
+
+  /* TWO-COL */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 12px 0; }
+  @media (max-width: 640px) { .two-col { grid-template-columns: 1fr; } }
+
+  /* FLOW */
+  .flow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    align-items: center;
+    margin: 14px 0;
+    font-size: 13px;
+  }
+  .flow-step {
+    background: var(--ink);
+    color: white;
+    padding: 7px 14px;
+    border-radius: var(--radius-xs);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    white-space: nowrap;
+    transition: all 0.2s;
+  }
+  .flow-step:hover { transform: translateY(-1px); box-shadow: var(--shadow-sm); }
+  .flow-arrow {
+    color: var(--accent);
+    font-size: 18px;
+    padding: 0 8px;
+    font-weight: bold;
+  }
+
+  /* TOP NAV */
+  nav {
+    position: sticky;
+    top: 0;
+    background: var(--nav-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 8px 32px;
+    z-index: 100;
+    display: flex;
+    gap: 2px;
+    overflow-x: auto;
+    font-size: 14px;
+    scrollbar-width: none;
+  }
+  nav::-webkit-scrollbar { display: none; }
+  nav a {
+    color: var(--weak);
+    text-decoration: none;
+    white-space: nowrap;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    padding: 5px 12px;
+    border-radius: var(--radius-xs);
+    transition: all 0.2s;
+    position: relative;
+    letter-spacing: 0.08px;
+    font-size: 13px;
+  }
+  nav a:hover { background: var(--surface); color: var(--ink); }
+  nav a.active {
+    background: var(--accent);
+    color: white;
+    border-radius: var(--radius-sm);
+  }
+
+  /* SEARCH */
+  .search-trigger {
+    margin-left: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 5px 14px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s;
+    white-space: nowrap;
+    flex-shrink: 0;
+    letter-spacing: 0.08px;
+  }
+  .search-trigger:hover { border-color: var(--accent); color: var(--accent); }
+  .search-trigger kbd {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 10px;
+  }
+
+  /* SEARCH MODAL */
+  .search-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 999;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 15vh;
+    backdrop-filter: blur(4px);
+  }
+  .search-overlay.open { display: flex; }
+  .search-modal {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    width: min(560px, 90vw);
+    max-height: 60vh;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    animation: modalIn 0.2s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  .search-input-wrap {
+    padding: 16px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .search-input-wrap .icon { color: var(--muted); font-size: 18px; flex-shrink: 0; }
+  .search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    font-family: 'DM Sans', sans-serif;
+    background: transparent;
+    color: var(--ink);
+  }
+  .search-input::placeholder { color: var(--muted); }
+  .search-results {
+    overflow-y: auto;
+    max-height: 45vh;
+    padding: 8px;
+  }
+  .search-result-item {
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.15s;
+    display: block;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .search-result-item:hover { background: var(--surface); }
+  .search-result-item .result-session {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--accent);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .search-result-item .result-title {
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: 2px;
+  }
+  .search-result-item .result-preview {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 2px;
+    line-height: 1.4;
+  }
+  .search-result-item mark {
+    background: var(--highlight);
+    color: inherit;
+    border-radius: 2px;
+    padding: 0 2px;
+  }
+  .search-empty {
+    padding: 40px 20px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  /* BACK TO TOP */
+  .back-to-top {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-md);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s;
+    z-index: 90;
+  }
+  .back-to-top.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .back-to-top:hover {
+    transform: translateY(-2px);
+    background: var(--accent-hover);
+    box-shadow: var(--shadow-lg);
+  }
+
+  footer {
+    text-align: center;
+    padding: 40px;
+    color: var(--muted);
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    border-top: 1px solid var(--border);
+    letter-spacing: 0.07px;
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeSlideIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes modalIn {
+    from { opacity: 0; transform: translateY(-20px) scale(0.97); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  .animate-in {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+  .animate-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* PRINT STYLES */
+  @media print {
+    .scroll-progress, nav, .back-to-top, .search-overlay,
+    .cover-controls, .section-done-btn, .study-progress-bar,
+    .mcq-reveal-btn, .mcq-reset-btn, .mcq-score-summary,
+    .search-trigger { display: none !important; }
+    body { font-size: 11pt; }
+    .cover { padding: 30px; break-after: page; }
+    .toc { break-after: page; }
+    .session { break-inside: avoid; }
+    .mcq.revealed .mcq-ans { display: block !important; }
+    .mcq-options li { cursor: default; }
+    .card:hover, .formula:hover, .callout:hover, .flow-step:hover { transform: none; }
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .cover { padding: 40px 24px 36px; }
+    .toc { padding: 24px; }
+    nav { padding: 8px 16px; }
+    main { padding: 32px 16px 60px; }
+    .session-header { flex-wrap: wrap; gap: 12px; }
+    .session-num { font-size: 36px; min-width: 42px; }
+    .session-title-block h2 { font-size: 22px; }
+    .card-grid { grid-template-columns: 1fr; }
+    .flow { gap: 4px; }
+    .flow-step { font-size: 10px; padding: 5px 10px; }
+    .flow-arrow { padding: 0 4px; font-size: 14px; }
+    .cover-top { flex-direction: column-reverse; gap: 12px; }
+    .cover-controls { align-self: flex-end; }
+  }
+</style>
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<div class="cover">
+  <div class="cover-top">
+    <div>
+      <div class="cover-tag">Complete Study Guide &middot; PM Course</div>
+      <h1>Product Management<br>Exam Notes</h1>
+      <p>All sessions distilled: frameworks, formulas, MCQ prep, and descriptive answer guides. Everything you need for tomorrow.</p>
+    </div>
+    <div class="cover-controls">
+      <button onclick="toggleDarkMode()" title="Toggle dark mode" id="themeBtn">&#9789;</button>
+      <button onclick="window.print()" title="Print / Save PDF">&#9113;</button>
+    </div>
+  </div>
+  <div class="cover-sessions">
+    <span>S2 Product Thinking</span>
+    <span>S3 Segments & Sizing</span>
+    <span>S4 Competitive</span>
+    <span>S5 Qualitative Research</span>
+    <span>S6 Quantitative & Analytics</span>
+    <span>S7 Metrics & A/B</span>
+    <span>S9 Business Models</span>
+    <span>S10 Discovery & MVPs (Minimum Viable Products)</span>
+    <span>S11 Prioritization</span>
+    <span>S12 Roadmapping</span>
+    <span>S13 PRDs (Product Requirements Docs) & UX (User Experience)</span>
+    <span>S15 Enterprise & API (Application Programming Interface)</span>
+  </div>
+  <div class="study-progress-bar">
+    <div class="label">
+      <span>Study Progress</span>
+      <span id="progressPct">0%</span>
+    </div>
+    <div class="study-progress-track">
+      <div class="study-progress-fill" id="progressFill"></div>
+    </div>
+  </div>
+</div>
+
+<div class="toc">
+  <h2>Quick Jump</h2>
+  <div class="toc-grid">
+    <a href="#s2" data-section="s2"><span class="num">S2</span> Product Thinking <span class="check">&#10003;</span></a>
+    <a href="#s3" data-section="s3"><span class="num">S3</span> Segments & Market Sizing <span class="check">&#10003;</span></a>
+    <a href="#s4" data-section="s4"><span class="num">S4</span> Competitive & Positioning <span class="check">&#10003;</span></a>
+    <a href="#s5" data-section="s5"><span class="num">S5</span> Qualitative Research <span class="check">&#10003;</span></a>
+    <a href="#s6" data-section="s6"><span class="num">S6</span> Quant & Analytics <span class="check">&#10003;</span></a>
+    <a href="#s7" data-section="s7"><span class="num">S7</span> Metrics, North Star & A/B <span class="check">&#10003;</span></a>
+    <a href="#s9" data-section="s9"><span class="num">S9</span> Business Models & Pricing <span class="check">&#10003;</span></a>
+    <a href="#s10" data-section="s10"><span class="num">S10</span> Discovery & Validation <span class="check">&#10003;</span></a>
+    <a href="#s11" data-section="s11"><span class="num">S11</span> Prioritization & Stakeholders <span class="check">&#10003;</span></a>
+    <a href="#s12" data-section="s12"><span class="num">S12</span> Roadmapping & Product Ops <span class="check">&#10003;</span></a>
+    <a href="#s13" data-section="s13"><span class="num">S13</span> PRDs, UX & Quality <span class="check">&#10003;</span></a>
+    <a href="#s15" data-section="s15"><span class="num">S15</span> Enterprise, Platform & API <span class="check">&#10003;</span></a>
+    <a href="#mcq"><span class="num">&#10022;</span> MCQ Practice Bank <span class="check">&#10003;</span></a>
+    <a href="#cases"><span class="num">&#10022;</span> Case Study Questions <span class="check">&#10003;</span></a>
+    <a href="#templates"><span class="num">&#10022;</span> Quick Templates <span class="check">&#10003;</span></a>
+  </div>
+</div>
+
+<nav id="mainNav">
+  <a href="#s2" data-nav="s2">S2</a>
+  <a href="#s3" data-nav="s3">S3</a>
+  <a href="#s4" data-nav="s4">S4</a>
+  <a href="#s5" data-nav="s5">S5</a>
+  <a href="#s6" data-nav="s6">S6</a>
+  <a href="#s7" data-nav="s7">S7</a>
+  <a href="#s9" data-nav="s9">S9</a>
+  <a href="#s10" data-nav="s10">S10</a>
+  <a href="#s11" data-nav="s11">S11</a>
+  <a href="#s12" data-nav="s12">S12</a>
+  <a href="#s13" data-nav="s13">S13</a>
+  <a href="#s15" data-nav="s15">S15</a>
+  <a href="#mcq" data-nav="mcq">MCQs</a>
+  <a href="#cases" data-nav="cases">Cases</a>
+  <a href="#templates" data-nav="templates">Templates</a>
+  <button class="search-trigger" onclick="openSearch()">
+    <span>&#128269;</span> Search <kbd>&#8984;K</kbd>
+  </button>
+</nav>
+
+<!-- SEARCH MODAL -->
+<div class="search-overlay" id="searchOverlay" onclick="if(event.target===this)closeSearch()">
+  <div class="search-modal">
+    <div class="search-input-wrap">
+      <span class="icon">&#128269;</span>
+      <input class="search-input" id="searchInput" type="text" placeholder="Search topics, formulas, frameworks..." autofocus>
+    </div>
+    <div class="search-results" id="searchResults">
+      <div class="search-empty">Start typing to search across all sessions...</div>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- ===================== S2 ===================== -->
+<section class="session animate-in" id="s2">
+  <div class="session-header">
+    <div class="session-num">02</div>
+    <div class="session-title-block">
+      <h2>Product Thinking & Problem Framing</h2>
+      <div class="subtitle">JTBD (Jobs-to-be-Done) &middot; Outcome Statements &middot; Constraints &middot; Opportunity Brief</div>
+    </div>
+    <button class="section-done-btn" data-section="s2" onclick="toggleStudied(this)">Mark studied</button>
+  </div>
+
+  <div class="topic">
+    <h3>Core Idea</h3>
+    <p><strong>Problem framing is the highest-leverage PM skill</strong> - it sets the user, the metric, and the scope boundaries before any solution is discussed. 42% of startups cite "no market need" as the top failure reason. If you can't write the problem + metric in 1 minute, you're not ready to build.</p>
+    <div class="callout teal"><strong>Rule</strong> If you can't measure the impact, you don't understand the problem yet.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Key Terminology Cheat Sheet</h3>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">Segment</div><div class="card-body">Targetable group you can reach and measure</div></div>
+      <div class="card teal"><div class="card-title">Persona</div><div class="card-body">Empathy story/archetype (NOT a market size)</div></div>
+      <div class="card lavender"><div class="card-title">ICP (Ideal Customer Profile)</div><div class="card-body">B2B (Business-to-Business) best-fit buyer profile (org type + readiness)</div></div>
+      <div class="card gold"><div class="card-title">JTBD (Jobs-to-be-Done)</div><div class="card-body">The <em>progress</em> someone wants to make in a situation</div></div>
+      <div class="card mint"><div class="card-title">Outcome Metric</div><div class="card-body">Measure of impact/adoption - not output/features</div></div>
+      <div class="card"><div class="card-title">Guardrail</div><div class="card-body">Metric that must NOT degrade while improving success</div></div>
+      <div class="card teal"><div class="card-title">Constraint</div><div class="card-body">Real boundary: time, compliance, capacity, platform</div></div>
+      <div class="card lavender"><div class="card-title">Non-goal</div><div class="card-body">Explicitly out of scope - prevents scope creep</div></div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Problem Statement Formula</h3>
+    <div class="formula">
+      <span class="label">Problem Statement Structure</span>
+      [Segment] + [Pain] + [Context] + [Measurable Impact]
+    </div>
+    <p>Example: "Mid-market ops teams lose 3+ hours/week on approval workflows because email-based processes lack traceability, leading to compliance risk and decision delays."</p>
+  </div>
+
+  <div class="topic">
+    <h3>Outputs vs Outcomes (Critical Distinction)</h3>
+    <div class="two-col">
+      <div class="card" style="border-color:#fee2e2">
+        <div class="card-title" style="color:var(--accent)">Output (BAD)</div>
+        <div class="card-body">"Ship dashboard redesign"<br>"Launch AI assistant"<br>"Add team analytics page"</div>
+      </div>
+      <div class="card" style="border-color:#d1fae5">
+        <div class="card-title" style="color:var(--correct-fg)">Outcome (GOOD)</div>
+        <div class="card-body">"Increase activation from 32% to 45%"<br>"Reduce time-to-value for new teams"<br>"Improve paid conversion from trial"</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Opportunity Brief Structure (A2 Deliverable)</h3>
+    <ul>
+      <li><strong>Segment:</strong> Who specifically?</li>
+      <li><strong>Problem statement:</strong> Pain + context + measurable impact</li>
+      <li><strong>Why now:</strong> What changed? Urgency driver?</li>
+      <li><strong>Constraints:</strong> Real limits on solution space</li>
+      <li><strong>Non-goals:</strong> What we will NOT solve</li>
+      <li><strong>Success metric + baseline:</strong> What moves? From where?</li>
+      <li><strong>Guardrail:</strong> What must not worsen?</li>
+      <li><strong>Top 3 assumptions:</strong> Ranked by risk</li>
+    </ul>
+  </div>
+
+  <div class="topic">
+    <h3>Product Thinking Lens: What Good Balances</h3>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">Value</div><div class="card-body">Does it create real user value?</div></div>
+      <div class="card teal"><div class="card-title">Usability</div><div class="card-body">Can users actually use it?</div></div>
+      <div class="card lavender"><div class="card-title">Feasibility</div><div class="card-body">Can we build it?</div></div>
+      <div class="card gold"><div class="card-title">Viability</div><div class="card-body">Does it work for the business?</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== S3 ===================== -->
+<section class="session animate-in" id="s3">
+  <div class="session-header">
+    <div class="session-num">03</div>
+    <div class="session-title-block">
+      <h2>Customers, Segments & Market Sizing</h2>
+      <div class="subtitle">TAM (Total Addressable Market) &middot; SAM (Serviceable Addressable Market) &middot; SOM (Serviceable Obtainable Market) &middot; Bottom-up &middot; Segment Scorecard &middot; Beachhead</div>
+    </div>
+    <button class="section-done-btn" data-section="s3" onclick="toggleStudied(this)">Mark studied</button>
+  </div>
+
+  <div class="topic">
+    <h3>Core Idea</h3>
+    <p><strong>"The best segment isn't the biggest - it's the one you can win, and prove."</strong> Sizing is a decision tool: it helps you say "no" with confidence and allocate scarce resources to markets worth building for.</p>
+  </div>
+
+  <div class="topic">
+    <h3>TAM / SAM / SOM</h3>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title">TAM</div>
+        <div class="card-body"><strong>Total Addressable Market</strong><br>All buyers for this specific job-to-be-done (NOT the whole industry)</div>
+      </div>
+      <div class="card teal">
+        <div class="card-title">SAM</div>
+        <div class="card-body"><strong>Serviceable Addressable Market</strong><br>Segment/geo/constraints you CAN serve with your current capabilities</div>
+      </div>
+      <div class="card gold">
+        <div class="card-title">SOM</div>
+        <div class="card-body"><strong>Serviceable Obtainable Market</strong><br>What you can WIN in 12–24 months, constrained by GTM capacity</div>
+      </div>
+    </div>
+    <div class="callout"><strong>Key Rule</strong> SOM must be constrained by your GTM (Go-to-Market) capacity (pipeline, conversion rate, rollout bandwidth) , not just market share wishes.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Market Sizing Formula</h3>
+    <div class="formula">
+      <span class="label">Base Formula</span>
+      Market Size = (# of customers) &times; (revenue per customer)
+    </div>
+    <p>Then apply reality filters: market boundary, adoption & switching friction, pricing/packaging, GTM (Go-to-Market) capacity, competition intensity.</p>
+  </div>
+
+  <div class="topic">
+    <h3>Sizing Methods - Use At Least 2 + Triangulate</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Method</th><th>How It Works</th><th>When to Use</th><th>Watch Out</th></tr>
+        <tr><td><strong>Top-down</strong></td><td>Start from credible total, apply filters</td><td>Quick direction, investor decks</td><td>Easy to inflate; must sanity-check with bottom-up</td></tr>
+        <tr><td><strong>Bottom-up</strong></td><td>Units &times; Price &times; Adoption % (fully auditable)</td><td>Most credible for defensible models</td><td>Labor intensive; assumptions must be sourced</td></tr>
+        <tr><td><strong>Value theory</strong></td><td>Value created &rarr; willingness to pay</td><td>Pricing discovery phase</td><td>Theoretical; needs behavioral validation</td></tr>
+        <tr><td><strong>Analogs</strong></td><td>Comparable product's penetration + ARPU</td><td>New market with established proxies</td><td>Context differences matter; justify the analogy</td></tr>
+      </table>
+    </div>
+    <div class="callout gold"><strong>Triangulation Rule</strong> If your two methods differ by more than 2–3&times;, your assumptions are wrong - or your market boundary is.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Market Boundary Canvas (Fill Before Any Math)</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Field</th><th>What to Define</th></tr>
+        <tr><td>Job (outcome)</td><td>What outcome is the customer purchasing?</td></tr>
+        <tr><td>Buyer (budget owner)</td><td>Who controls the budget decision?</td></tr>
+        <tr><td>Context</td><td>Workflow/constraints/industry</td></tr>
+        <tr><td>Geography + timeframe</td><td>Where and in what time horizon?</td></tr>
+        <tr><td>Substitutes</td><td>What competes for the same budget/job?</td></tr>
+        <tr><td>Unit for sizing</td><td>Accounts / users / transactions?</td></tr>
+      </table>
+    </div>
+    <div class="callout"><strong>Red Flags in Sizing</strong> "Fintech is $X trillion" &middot; Users &ne; buyers &middot; 100% adoption assumptions &middot; Double counting &middot; No pricing logic</div>
+  </div>
+
+  <div class="topic">
+    <h3>Segment Scorecard (Beachhead Selection)</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Criterion</th><th>What to Look For</th></tr>
+        <tr><td>Pain severity</td><td>High urgency + high cost of status quo</td></tr>
+        <tr><td>Willingness to pay</td><td>Budget exists + ROI story is credible</td></tr>
+        <tr><td>Reachability</td><td>You can find and reach them (channels, communities)</td></tr>
+        <tr><td>Time-to-value</td><td>Visible win quickly; low setup friction</td></tr>
+        <tr><td>Differentiation</td><td>Clear wedge vs alternatives</td></tr>
+        <tr><td>Retention potential</td><td>Recurring usage; switching costs or habit</td></tr>
+        <tr><td>Competition intensity</td><td>Not a knife fight with 10 incumbents</td></tr>
+        <tr><td>Strategic fit</td><td>Matches your team's strengths and roadmap</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== S4 ===================== -->
+<section class="session animate-in" id="s4">
+  <div class="session-header">
+    <div class="session-num">04</div>
+    <div class="session-title-block">
+      <h2>Competitive Landscape & Positioning</h2>
+      <div class="subtitle">Competitors vs Alternatives &middot; Value Proposition &middot; Positioning Statement &middot; Message Map &middot; ICP (Ideal Customer Profile)</div>
+    </div>
+    <button class="section-done-btn" data-section="s4" onclick="toggleStudied(this)">Mark studied</button>
+  </div>
+
+  <div class="topic">
+    <h3>The Big Insight</h3>
+    <p><strong>Most deals are lost to the buyer's default alternative (DIY, spreadsheets, status quo) - not to direct competitors.</strong> If you can't name the #1 alternative buyers compare you to, you can't control the category lens.</p>
+  </div>
+
+  <div class="topic">
+    <h3>Competitors vs Alternatives - Two Different Games</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Competitors (Same Category)</div>
+        <div class="card-body">
+          <ul>
+            <li>Same buyer expectations (feature checklist + pricing norms)</li>
+            <li>You win by outperforming on the category's decision drivers</li>
+            <li>Drives <strong>parity expectations</strong></li>
+            <li>Messaging: "better/faster/cheaper than X"</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card teal">
+        <div class="card-title">Alternatives (Different Category, Same Job)</div>
+        <div class="card-body">
+          <ul>
+            <li>Includes DIY, spreadsheets, email, WhatsApp, "do nothing"</li>
+            <li>Drives <strong>switching fear</strong></li>
+            <li>Messaging: "why this approach is smarter"</li>
+            <li>Where category choice and narrative matter most</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Differentiation Framework: Parity &rarr; Differentiator &rarr; Proof</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Level</th><th>What It Is</th><th>Example</th></tr>
+        <tr><td>Parity (table stakes)</td><td>Must-have just to enter shortlist</td><td>Contacts/pipeline/email sync</td></tr>
+        <tr><td>Differentiator (wedge)</td><td>Meaningful, defensible, provable advantage</td><td>Prebuilt workflows for specific ICP (Ideal Customer Profile)</td></tr>
+        <tr><td>Proof (reasons to believe)</td><td>Evidence that makes the claim credible</td><td>Time-to-first-value metric, customer story</td></tr>
+      </table>
+    </div>
+    <div class="callout gold"><strong>Moat Test</strong> Is it Meaningful (moves a decision driver)? Defensible (hard to copy)? Provable (you can show evidence fast)? If not all 3 - discard it.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Positioning Statement Template</h3>
+    <div class="formula">
+      <span class="label">Positioning OS (Discovery Version)</span>
+      For [ICP , Ideal Customer Profile]<br>
+      Who see us as [category/type of solution]<br>
+      We help them [achieve outcome]<br>
+      Because [mechanism / capability]<br>
+      Unlike [alternative], we [trade-off / focus]
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Message Map Structure</h3>
+    <ul>
+      <li><strong>1 Core message:</strong> The single claim you want buyers to remember</li>
+      <li><strong>3 Proof points:</strong> Evidence buckets (data, story, demo, trust signal)</li>
+      <li><strong>Top 3 Objections + Answers:</strong> Switching fears + mitigation</li>
+    </ul>
+    <div class="callout"><strong>Quality Check</strong> Every claim must either (a) map to a buyer decision driver or (b) remove a switching fear - and be backed by a proof asset you can actually show.</div>
+  </div>
+
+  <div class="topic">
+    <h3>6-Step Competitive Workflow</h3>
+    <div class="flow">
+      <div class="flow-step">1. Define ICP (Ideal Customer Profile)</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">2. Map comp set</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">3. Inventory diff</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">4. Switching costs</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">5. Category choice</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">6. Position + Message</div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Switching Cost Types</h3>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">Financial</div><div class="card-body">Sunk cost, contract penalties, migration cost</div></div>
+      <div class="card teal"><div class="card-title">Process</div><div class="card-body">Workflow re-training, change management effort</div></div>
+      <div class="card lavender"><div class="card-title">Relational</div><div class="card-body">Vendor trust built, account history, integration depth</div></div>
+      <div class="card gold"><div class="card-title">Technical</div><div class="card-body">API integrations, data formats, ecosystem lock-in</div></div>
+    </div>
+    <p style="margin-top:8px">To reduce switching friction early: CSV (Comma-Separated Values) import + templates, guided setup, freemium trials, migration concierge, prebuilt integrations.</p>
+  </div>
+</section>
+
+<!-- ===================== S5 ===================== -->
+<section class="session animate-in" id="s5">
+  <div class="session-header">
+    <div class="session-num">05</div>
+    <div class="session-title-block">
+      <h2>Qualitative Research & Insight Synthesis</h2>
+      <div class="subtitle">Interview Design &middot; Affinity Mapping &middot; Insight Statements &middot; Opportunities &middot; JTBD (Jobs-to-be-Done)</div>
+    </div>
+    <button class="section-done-btn" data-section="s5" onclick="toggleStudied(this)">Mark studied</button>
+  </div>
+
+  <div class="topic">
+    <h3>Core Idea</h3>
+    <p><strong>Qual research reduces decision risk by making customer behavior legible.</strong> Better evidence beats better opinions. If your output is only quotes, you didn't synthesize.</p>
+    <div class="two-col">
+      <div class="card" style="border-color:#fee2e2">
+        <div class="card-title" style="color:var(--accent)">Expensive Loop</div>
+        <div class="card-body">Assumption &rarr; Build &rarr; Launch &rarr; Learn (too late)</div>
+      </div>
+      <div class="card" style="border-color:#d1fae5">
+        <div class="card-title" style="color:var(--correct-fg)">Cheap Loop</div>
+        <div class="card-body">Evidence &rarr; Mechanism &rarr; Bet &rarr; Measure</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Key Terminology</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Term</th><th>Definition</th><th>Strength</th></tr>
+        <tr><td>Observation</td><td>What people DO</td><td>Strongest evidence</td></tr>
+        <tr><td>Self-report</td><td>What people SAY they do</td><td>Weaker</td></tr>
+        <tr><td>Preference</td><td>What people say they WANT</td><td>Weakest</td></tr>
+        <tr><td>Finding</td><td>A fact observed in data</td><td>-</td></tr>
+        <tr><td>Theme</td><td>A recurring pattern of findings</td><td>-</td></tr>
+        <tr><td>Insight</td><td>Theme + implication (so what?)</td><td>Decision-ready</td></tr>
+        <tr><td>Opportunity</td><td>An insight framed as a bet</td><td>Actionable</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Qual Method Chooser</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Goal</th><th>Best Method</th><th>Sample Size</th><th>Output</th></tr>
+        <tr><td>Explore needs</td><td>Problem interviews</td><td>6–12</td><td>Themes / JTBD</td></tr>
+        <tr><td>Workflow/context</td><td>Contextual inquiry</td><td>4–8</td><td>Friction map</td></tr>
+        <tr><td>Validate UI</td><td>Usability tests</td><td>5–8 per segment</td><td>Severity issues</td></tr>
+        <tr><td>Over time</td><td>Diary study</td><td>10–20</td><td>Triggers / timeline</td></tr>
+        <tr><td>Messaging</td><td>Concept test</td><td>8–15</td><td>Objections + language</td></tr>
+      </table>
+    </div>
+    <div class="callout teal"><strong>Heuristic</strong> Behavior-in-context &rarr; Observational methods. Meaning/trade-offs &rarr; Conversational methods.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Interview Best Practices</h3>
+    <div class="two-col">
+      <div class="card" style="border-color:#d1fae5">
+        <div class="card-title" style="color:var(--correct-fg)">Gold-Standard Questions</div>
+        <div class="card-body">
+          <ul>
+            <li>"Tell me about the <em>last time</em>…"</li>
+            <li>"Walk me through the steps…"</li>
+            <li>"What did you do when that failed?"</li>
+            <li>"What did that cost you (time/money/risk)?"</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card" style="border-color:#fee2e2">
+        <div class="card-title" style="color:var(--accent)">Avoid These</div>
+        <div class="card-body">
+          <ul>
+            <li>"Would you use…?" (hypothetical)</li>
+            <li>"Do you like…?" (leading)</li>
+            <li>"Wouldn't it be great if…?" (leading)</li>
+            <li>"Would you pay…?" (hypothetical)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Bias Types (Know These for MCQs)</h3>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">Confirmation Bias</div><div class="card-body">Hearing what you want to hear</div></div>
+      <div class="card teal"><div class="card-title">Social Desirability</div><div class="card-body">Respondent being polite, not honest</div></div>
+      <div class="card lavender"><div class="card-title">Availability Bias</div><div class="card-body">Recent story feels more common than it is</div></div>
+      <div class="card gold"><div class="card-title">Framing Effects</div><div class="card-body">Your wording changes the answer</div></div>
+    </div>
+    <p style="margin-top:8px"><strong>Mitigation:</strong> Ask for examples, artifacts, receipts. Keep returning to specifics: "What happened next?"</p>
+  </div>
+
+  <div class="topic">
+    <h3>Insight Statement Formula</h3>
+    <div class="formula">
+      <span class="label">High-Integrity Insight</span>
+      Evidence (quotes, clips, counts) + Mechanism (why it happens) + Implication (so what / what changes)
+    </div>
+    <p>Synthesis pipeline: Raw notes &rarr; Clusters &rarr; Themes &rarr; Insights &rarr; Opportunities/Bets</p>
+  </div>
+</section>
+
+<!-- ===================== S6 ===================== -->
+<section class="session animate-in" id="s6">
+  <div class="session-header">
+    <div class="session-num">06</div>
+    <div class="session-title-block">
+      <h2>Quantitative Research & Analytics Foundations</h2>
+      <div class="subtitle">Surveys &middot; NPS (Net Promoter Score) / CSAT (Customer Satisfaction Score) &middot; Funnels &middot; Cohorts &middot; Tracking Plans</div>
+    </div>
+    <button class="section-done-btn" data-section="s6" onclick="toggleStudied(this)">Mark studied</button>
+  </div>
+
+  <div class="topic">
+    <h3>Quant vs Qual Decision Matrix</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Need</th><th>Best Tool</th><th>Why</th></tr>
+        <tr><td>Actual behavior at scale</td><td>Telemetry / product analytics</td><td>Observed; low self-report bias</td></tr>
+        <tr><td>Attitudes / preferences / awareness</td><td>Surveys</td><td>Can size across segments; captures stated constraints</td></tr>
+        <tr><td>Causality (impact of a change)</td><td>Experiments / A/B tests</td><td>Estimates lift; reduces confounding</td></tr>
+        <tr><td>Mechanisms / context / new needs</td><td>Qualitative</td><td>Explains "why"</td></tr>
+      </table>
+    </div>
+    <div class="takeaway">Best PMs use qual to explain "why" and quant to size "how much".</div>
+  </div>
+
+  <div class="topic">
+    <h3>4 Types of Quant Research</h3>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">Descriptive</div><div class="card-body"><strong>"What happened?"</strong><br>Funnels, cohorts, segments, trends</div></div>
+      <div class="card teal"><div class="card-title">Diagnostic</div><div class="card-body"><strong>"Why did it happen?"</strong><br>Decomposition, regression, attribution</div></div>
+      <div class="card lavender"><div class="card-title">Predictive</div><div class="card-body"><strong>"What will happen?"</strong><br>Propensity models, time series, scoring</div></div>
+      <div class="card gold"><div class="card-title">Causal</div><div class="card-body"><strong>"What is the impact of X?"</strong><br>A/B tests, holdouts, diff-in-diff</div></div>
+    </div>
+    <div class="callout gold"><strong>Rule</strong> Pick the minimum type that answers the decision. Don't jump to causal if you still don't understand baseline behavior.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Survey Types for PMs</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Type</th><th>Best For</th><th>Typical Output</th></tr>
+        <tr><td>CSAT (Customer Satisfaction) / pulse</td><td>Fixing a specific journey moment</td><td>Top-2 box + segment deltas</td></tr>
+        <tr><td>NPS (Net Promoter Score)</td><td>Macro trend & segmentation</td><td>NPS score + drivers (directional)</td></tr>
+        <tr><td>Concept test</td><td>Compare positioning options</td><td>Preference share + objections</td></tr>
+        <tr><td>MaxDiff (Maximum Difference Scaling) / trade-offs</td><td>Prioritization (when everything is "important")</td><td>Ranked importance + winners/losers</td></tr>
+        <tr><td>Pricing / WTP (Willingness to Pay)</td><td>Range/elasticity direction</td><td>Bands + sensitivity; validate with behavior</td></tr>
+      </table>
+    </div>
+    <div class="callout"><strong>Important!</strong> NPS (Net Promoter Score) is a relationship metric , NOT a diagnostic UX (User Experience) tool. Don't use it to fix a specific journey problem.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Survey 7-Step Process (with Gate Logic)</h3>
+    <ol>
+      <li><strong>Brief:</strong> Decision + hypothesis + population</li>
+      <li><strong>Constructs:</strong> Define what you're measuring</li>
+      <li><strong>Questionnaire:</strong> Draft + bias check</li>
+      <li><strong>Sampling:</strong> Quotas + n targets</li>
+      <li><strong>Pilot:</strong> Test for clarity + drop-off</li>
+      <li><strong>Field + clean:</strong> Quality monitoring + cleaning</li>
+      <li><strong>Report &rarr; Memo &rarr; Backlog:</strong> Action or next test</li>
+    </ol>
+  </div>
+
+  <div class="topic">
+    <h3>Tracking Plan Essentials</h3>
+    <ul>
+      <li><strong>Events:</strong> User actions to capture (at least 10 core events)</li>
+      <li><strong>Properties:</strong> Key attributes per event (user_id, plan_type, etc.)</li>
+      <li><strong>Owner:</strong> Who is responsible for each event</li>
+      <li><strong>Funnel steps:</strong> Ordered journey with defined entry/exit</li>
+      <li><strong>Cohort definition:</strong> Group by same start event + time window</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== S7 ===================== -->
+<section class="session animate-in" id="s7">
+  <div class="session-header">
+    <div class="session-num">07</div>
+    <div class="session-title-block">
+      <h2>Metrics, North Star & Experimentation</h2>
+      <div class="subtitle">NSM (North Star Metric) &middot; Metric Trees &middot; HEART / AARRR (Pirate Metrics) &middot; A/B Testing &middot; MDE (Minimum Detectable Effect) &middot; SRM (Sample Ratio Mismatch)</div>
+    </div>
+    <button class="section-done-btn" data-section="s7" onclick="toggleStudied(this)">Mark studied</button>
+  </div>
+
+  <div class="topic">
+    <h3>Types of Product Metrics (AARRR , Acquisition, Activation, Retention, Revenue, Referral)</h3>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">Acquisition</div><div class="card-body">Traffic, Signups, CAC (Customer Acquisition Cost), CPA (Cost Per Acquisition), Conversion Rate</div></div>
+      <div class="card teal"><div class="card-title">Activation</div><div class="card-body">First user success: account created, first purchase, first project</div></div>
+      <div class="card lavender"><div class="card-title">Engagement</div><div class="card-body">DAU (Daily Active Users) / MAU (Monthly Active Users), Session length, Feature usage, Stickiness (DAU/MAU)</div></div>
+      <div class="card gold"><div class="card-title">Retention</div><div class="card-body">Retention curves, Churn rate, Cohort analysis, Renewal rate</div></div>
+      <div class="card mint"><div class="card-title">Monetization</div><div class="card-body">ARPU (Average Revenue Per User), LTV (Lifetime Value), MRR (Monthly Recurring Revenue) / ARR (Annual Recurring Revenue), Gross margin, Conversion to paid</div></div>
+      <div class="card"><div class="card-title">Satisfaction</div><div class="card-body">NPS (Net Promoter Score), CSAT (Customer Satisfaction), CES (Customer Effort Score), App Store ratings</div></div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>NSM , North Star Metric</h3>
+    <p>The NSM (North Star Metric) captures <strong>sustained value delivered to customers</strong> and correlates with long-term business success. It should be: measurable, sensitive to product improvement, and hard to game.</p>
+    <div class="formula">
+      <span class="label">NSM Definition Checklist</span>
+      Unit (user/session/trip) + Time Window (per week, D7, W4) + Eligibility (who counts?) + Data Source
+    </div>
+    <p><strong>Cab booking example NSM:</strong> "Completed rides per active rider per week"</p>
+    <div class="callout teal"><strong>Anti-patterns</strong> Vanity metrics (total downloads, page views) that don't reflect actual value delivery. A metric that can be gamed easily.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Metric Tree Structure</h3>
+    <div class="flow">
+      <div class="flow-step">NSM</div>
+      <div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">Driver Metrics (leading)</div>
+      <div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">Controllable Levers</div>
+      <div class="flow-arrow">+</div>
+      <div class="flow-step">Guardrails</div>
+    </div>
+    <p><em>Example (cab booking):</em><br>
+    NSM: Completed rides/active rider/week<br>
+    Driver: Booking success rate &rarr; Lever: simplify pickup confirmation<br>
+    Driver: On-time pickup % &rarr; Lever: better ETA model<br>
+    Guardrails: cancellation rate, refunds, safety/SOS usage</p>
+  </div>
+
+  <div class="topic">
+    <h3>Measurement Frameworks - When to Use Each</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Framework</th><th>What It Measures</th><th>Best For</th></tr>
+        <tr><td><strong>HEART</strong> (Happiness, Engagement, Adoption, Retention, Task success)</td><td>Happiness, Engagement, Adoption, Retention, Task success</td><td>UX (User Experience) quality questions</td></tr>
+        <tr><td><strong>AARRR</strong> (Pirate Metrics)</td><td>Acquisition, Activation, Retention, Revenue, Referral</td><td>Growth bottleneck diagnosis</td></tr>
+        <tr><td><strong>OMTM</strong> (One Metric That Matters)</td><td>One Metric That Matters (short-term focus)</td><td>Team-level execution phase (4–8 weeks)</td></tr>
+        <tr><td><strong>Metric Tree</strong></td><td>NSM &rarr; Drivers &rarr; Levers &rarr; Guardrails</td><td>Strategy-to-execution system</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>A/B Testing Fundamentals</h3>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">MDE (Minimum Detectable Effect)</div><div class="card-body"><strong>Minimum Detectable Effect</strong> - smallest change worth detecting. Higher MDE = smaller sample needed.</div></div>
+      <div class="card teal"><div class="card-title">SRM (Sample Ratio Mismatch)</div><div class="card-body"><strong>Sample Ratio Mismatch</strong> - when control/treatment split differs from intended. Always check before reading results.</div></div>
+      <div class="card lavender"><div class="card-title">Power</div><div class="card-body">Probability of detecting a real effect. Typical standard: 80% power. More power = longer runtime or bigger sample.</div></div>
+      <div class="card gold"><div class="card-title">Guardrails</div><div class="card-body">Counter-metrics you won't sacrifice. Pre-specify these before starting the test.</div></div>
+    </div>
+    <div class="callout gold"><strong>A/B Testing Anti-patterns</strong> Peeking early and stopping when significant &middot; No guardrails &middot; Running on poorly defined metrics &middot; Forgetting SRM check</div>
+  </div>
+
+  <div class="topic">
+    <h3>End-to-End Measurement OS</h3>
+    <div class="flow">
+      <div class="flow-step">Decision</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">North Star</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">Metric Tree</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">Instrument</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">Diagnose</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">Experiment</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">Readout</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">Rollout</div>
+    </div>
+    <p style="margin-top:8px"><strong>Key principle:</strong> Experiments are not the starting point. Teams must first define value, define metrics, ensure data reliability, diagnose - and only then run causal tests.</p>
+  </div>
+</section>
+
+<!-- ===================== S9 ===================== -->
+<section class="session animate-in" id="s9">
+  <div class="session-header">
+    <div class="session-num">09</div>
+    <div class="session-title-block">
+      <h2>Business Models, Pricing & Packaging</h2>
+      <div class="subtitle">Revenue Models &middot; Value Metric &middot; Pricing Tiers &middot; Freemium &middot; Unit Economics (LTV, CAC, NRR)</div>
+    </div>
+    <button class="section-done-btn" data-section="s9" onclick="toggleStudied(this)">Mark studied</button>
+  </div>
+
+  <div class="topic">
+    <h3>Key Terminology</h3>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">Business Model</div><div class="card-body">How the product creates, delivers, AND captures value. Defines value loop + cost-to-serve + scaling behavior.</div></div>
+      <div class="card teal"><div class="card-title">Revenue Model</div><div class="card-body">The charging mechanism (subscription, usage, transaction, ads, licensing) - just ONE component of the business model.</div></div>
+      <div class="card lavender"><div class="card-title">Pricing</div><div class="card-body">Value metric + price points + discount rules + renewals</div></div>
+      <div class="card gold"><div class="card-title">Packaging</div><div class="card-body">Tiers, bundles, add-ons and fences that enable self-selection and upgrade triggers</div></div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Business Model Taxonomy</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Model</th><th>Core Logic</th><th>Key Metrics</th><th>Failure Mode</th></tr>
+        <tr><td><strong>Subscription SaaS (Software as a Service)</strong></td><td>Ongoing access; seat-based</td><td>NRR (Net Revenue Retention), churn, activation depth, CAC (Customer Acquisition Cost) payback</td><td>Metric mismatch (seat vs usage), shelfware</td></tr>
+        <tr><td><strong>Usage-based</strong></td><td>Value scales with consumption intensity</td><td>Gross margin/unit, usage retention, expansion rate</td><td>Bill shock, budgeting complexity</td></tr>
+        <tr><td><strong>Transactional / Take-rate</strong></td><td>Value per event/exchange</td><td>GMV (Gross Merchandise Value), take-rate, conversion, fraud rate</td><td>Disintermediation risk</td></tr>
+        <tr><td><strong>Marketplace</strong></td><td>Enable exchange; charge % of GMV (Gross Merchandise Value)</td><td>GMV, take-rate, market health</td><td>Leakage, trust/safety cost</td></tr>
+        <tr><td><strong>Freemium / PLG (Product-Led Growth)</strong></td><td>Free tier drives adoption; convert via limits</td><td>Freemium conversion %, support load, activation</td><td>Support load, low conversion rate</td></tr>
+        <tr><td><strong>Advertising</strong></td><td>Monetize attention; payer is advertiser</td><td>RPM (Revenue Per Mille/Thousand), CTR (Click-Through Rate), ad quality</td><td>User experience degradation</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>How to Choose a Business Model</h3>
+    <ul>
+      <li>What is the primary <strong>unit of value</strong> delivered?</li>
+      <li>What is the primary <strong>unit of cost-to-serve</strong>?</li>
+      <li>Is value <strong>continuous</strong> (subscription) or <strong>episodic</strong> (transaction)?</li>
+      <li>Does value <strong>scale with usage intensity</strong>? (&rarr; usage-based)</li>
+      <li>Is there a <strong>network effect</strong>? (&rarr; marketplace)</li>
+      <li>Long procurement cycles? (&rarr; enterprise licensing)</li>
+    </ul>
+    <div class="callout gold"><strong>Rule</strong> Name the dominant engine (subscription/usage/transaction) AND the distribution pattern (freemium, open core, ecosystem) that drives adoption. Also name the ROI (Return on Investment) story for the buyer.</div>
+  </div>
+
+  <div class="topic">
+    <h3>SpendWise Example (from Session 13 Materials)</h3>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">Free Tier</div><div class="card-body">1 bank, 3-month history</div></div>
+      <div class="card teal"><div class="card-title">Plus &pound;4.99/mo</div><div class="card-body">Unlimited banks + exports</div></div>
+      <div class="card gold"><div class="card-title">Pro &pound;9.99/mo</div><div class="card-body">Forecasting + multi-currency + priority support</div></div>
+    </div>
+    <p style="margin-top:8px">Target: 8–12% freemium conversion by month 12. CAC payback &lt;6 months. LTV:CAC &gt;3:1.</p>
+  </div>
+
+  <div class="topic">
+    <h3>Unit Economics Essentials</h3>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">LTV (Lifetime Value)</div><div class="card-body">Lifetime Value: ARPU (Avg. Revenue Per User) &times; Gross Margin % &divide; Churn Rate</div></div>
+      <div class="card teal"><div class="card-title">CAC (Customer Acquisition Cost)</div><div class="card-body">Customer Acquisition Cost: total sales+marketing &divide; new customers</div></div>
+      <div class="card lavender"><div class="card-title">LTV:CAC Ratio</div><div class="card-body">Target >3:1. Below 1:1 = unsustainable</div></div>
+      <div class="card gold"><div class="card-title">Payback Period</div><div class="card-body">CAC &divide; Monthly Gross Profit per customer. Target &lt;12 months (consumer), &lt;18 months (B2B , Business-to-Business)</div></div>
+      <div class="card mint"><div class="card-title">NRR (Net Revenue Retention)</div><div class="card-body">Net Revenue Retention: (MRR (Monthly Recurring Revenue) start + expansions - downgrades - churn) &divide; MRR start. >100% = net expansion</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== S10 ===================== -->
+<section class="session animate-in" id="s10">
+  <div class="session-header">
+    <div class="session-num">10</div>
+    <div class="session-title-block">
+      <h2>Discovery & Validation</h2>
+      <div class="subtitle">Assumption Mapping &middot; Hypothesis Writing &middot; MVP (Minimum Viable Product) Types &middot; Experiment Design</div>
+    </div>
+    <button class="section-done-btn" data-section="s10" onclick="toggleStudied(this)">Mark studied</button>
+  </div>
+
+  <div class="topic">
+    <h3>Discovery vs Delivery - Two Operating Systems</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Discovery Mode</div>
+        <div class="card-body">
+          Goal: reduce uncertainty<br>Output: evidence<br>Cadence: fast loops<br>Artifacts: cheap + reversible<br>Question: what to learn next?
+        </div>
+      </div>
+      <div class="card teal">
+        <div class="card-title">Delivery Mode</div>
+        <div class="card-body">
+          Goal: ship reliably<br>Output: working software<br>Cadence: planned execution<br>Artifacts: durable + scalable<br>Question: how to deliver with quality?
+        </div>
+      </div>
+    </div>
+    <div class="callout teal"><strong>Key Rule</strong> Move from discovery to delivery only when risk is meaningfully lower. Start with the biggest assumption, not the biggest roadmap item.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Assumption Mapping</h3>
+    <p>Map assumptions across <strong>Desirability</strong> (do users want this?), <strong>Feasibility</strong> (can we build it?), and <strong>Viability</strong> (does it work for the business?). Then rank by <strong>Uncertainty &times; Consequence of being wrong</strong>.</p>
+    <div class="callout"><strong>Rule</strong> Test the highest-risk, lowest-evidence assumption first. Don't build until you've de-risked the most dangerous assumption.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Hypothesis Writing Formula</h3>
+    <div class="formula">
+      <span class="label">Strong Hypothesis Template</span>
+      We believe [target user] has [problem or job].<br>
+      If we introduce [change], then [behavior X] will improve<br>
+      by [metric Y] within [time window Z].
+    </div>
+    <p><strong>Example:</strong> "If we add a first-step checklist, first-key-action completion will rise from 42% to 50% in 7 days."</p>
+    <div class="two-col">
+      <div class="card" style="border-color:#fee2e2">
+        <div class="card-title" style="color:var(--accent)">Weak Hypothesis</div>
+        <div class="card-body">"Users will love the new dashboard." (No segment, behavior, metric, or time frame)</div>
+      </div>
+      <div class="card" style="border-color:#d1fae5">
+        <div class="card-title" style="color:var(--correct-fg)">Strong Hypothesis</div>
+        <div class="card-body">Names: User group + Intervention + Behavior + Threshold + Time window</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>MVP (Minimum Viable Product) Types , Pick by Risk</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>MVP Type</th><th>Best For</th><th>Signals to Watch</th><th>Common Mistake</th></tr>
+        <tr><td><strong>Prototype</strong></td><td>Testing flow, copy, and structure. Do users understand and navigate?</td><td>Task completion, confusion points, time to complete</td><td>Treating prototype clicks as proof of WTP (Willingness to Pay) or sustained usage</td></tr>
+        <tr><td><strong>Concierge</strong></td><td>Testing real value with manual delivery backstage. High-touch services.</td><td>Repeat usage, WTP (Willingness to Pay), quality expectations, service friction</td><td>Mistaking manual heroics for a scalable business model</td></tr>
+        <tr><td><strong>Fake-door</strong></td><td>Testing demand/intent fast before building capability</td><td>CTR (Click-Through Rate), signup rate, segment differences, drop after clarification</td><td>Treating shallow clicks as proof of lasting value</td></tr>
+        <tr><td><strong>Wizard of Oz</strong></td><td>Testing automated-feeling experience when automation isn't ready (AI)</td><td>Trust/confidence, task completion, latency tolerance</td><td>Hiding risks that would change user consent</td></tr>
+      </table>
+    </div>
+    <div class="callout gold"><strong>Quick Checkpoint Logic</strong> Premium service, nothing built &rarr; Fake-door | AI assistant but model not ready &rarr; Wizard of Oz | Complex high-touch service &rarr; Concierge | Test flow clarity in 24 hrs &rarr; Prototype</div>
+  </div>
+
+  <div class="topic">
+    <h3>Experiment Card Structure</h3>
+    <ul>
+      <li><strong>Hypothesis:</strong> Specific belief to test</li>
+      <li><strong>Test method:</strong> How you'll test it</li>
+      <li><strong>Primary metric:</strong> One outcome reflecting core behavior</li>
+      <li><strong>Success threshold:</strong> Pre-agreed number that changes the decision (e.g., 42% &rarr; 50%)</li>
+      <li><strong>Guardrail:</strong> What must not worsen</li>
+      <li><strong>Decision owner:</strong> Named person</li>
+      <li><strong>Decision rules:</strong> Scale / Iterate / Stop criteria</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== S11 ===================== -->
+<section class="session animate-in" id="s11">
+  <div class="session-header">
+    <div class="session-num">11</div>
+    <div class="session-title-block">
+      <h2>Prioritization, Stakeholders & Decision Memos</h2>
+      <div class="subtitle">RICE (Reach, Impact, Confidence, Effort) &middot; WSJF (Weighted Shortest Job First) &middot; Kano &middot; MoSCoW (Must, Should, Could, Won't) &middot; DACI (Driver, Approver, Contributor, Informed) &middot; Decision Memos</div>
+    </div>
+    <button class="section-done-btn" data-section="s11" onclick="toggleStudied(this)">Mark studied</button>
+  </div>
+
+  <div class="topic">
+    <h3>PM Decision Stack</h3>
+    <div class="flow">
+      <div class="flow-step">1. Frame</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">2. Prioritize</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">3. Align stakeholders</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">4. Write the memo</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">5. Decide + review</div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Prioritization Framework Chooser</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Framework</th><th>Best When</th><th>Why It Helps</th></tr>
+        <tr><td><strong>RICE</strong></td><td>Many comparable ideas with estimable inputs</td><td>Combines upside with cost; discounts weak evidence via confidence</td></tr>
+        <tr><td><strong>ICE</strong> (Impact, Confidence, Ease)</td><td>Quick workshop when only directional estimates available</td><td>Lightweight; great for PLG (Product-Led Growth) / growth experiment lists</td></tr>
+        <tr><td><strong>Impact–Effort 2&times;2</strong></td><td>Early sorting; visual alignment needed</td><td>Honest roughness beats fake rigor; good for exec conversations</td></tr>
+        <tr><td><strong>WSJF</strong> (Weighted Shortest Job First)</td><td>Waiting is expensive; delivery programs</td><td>Makes urgency and job size visible together</td></tr>
+        <tr><td><strong>Kano</strong></td><td>Shaping feature set / release scope</td><td>Separates must-haves from performance features and delighters</td></tr>
+        <tr><td><strong>MoSCoW</strong></td><td>Time-boxed release scope negotiation</td><td>Forces commitment on "must" vs "could" - prevents everything being urgent</td></tr>
+        <tr><td><strong>Narrative thesis</strong></td><td>Large, discontinuous strategic bets</td><td>Better than feature math for existential choices</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>RICE (Reach, Impact, Confidence, Effort) Formula</h3>
+    <div class="formula">
+      <span class="label">RICE Score</span>
+      RICE = (Reach &times; Impact &times; Confidence) &divide; Effort
+    </div>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">Reach</div><div class="card-body">How many users/accounts affected in the time period? (Easiest place for hidden optimism)</div></div>
+      <div class="card teal"><div class="card-title">Impact</div><div class="card-body">How strongly does it move the target metric? (Scale: 0.25 = minimal, 3 = massive)</div></div>
+      <div class="card lavender"><div class="card-title">Confidence</div><div class="card-body">How trustworthy are the inputs? Lower confidence aggressively when evidence is thin.</div></div>
+      <div class="card gold"><div class="card-title">Effort</div><div class="card-body">Team time/capacity cost. Always pair score with a narrative explanation.</div></div>
+    </div>
+    <div class="callout"><strong>Usage Rules</strong> Use RICE when options are similar enough to compare. Do NOT force onto executive strategy bets or existential choices. Always pair score with narrative.</div>
+  </div>
+
+  <div class="topic">
+    <h3>MoSCoW (Must, Should, Could, Won't) Categories</h3>
+    <div class="card-grid">
+      <div class="card" style="border-color:var(--accent)"><div class="card-title">Must</div><div class="card-body">Critical for this release; launch cannot proceed without it</div></div>
+      <div class="card teal"><div class="card-title">Should</div><div class="card-body">Important but launch can proceed without it</div></div>
+      <div class="card lavender"><div class="card-title">Could</div><div class="card-body">Nice-to-have; include if capacity remains</div></div>
+      <div class="card" style="border-color:#d1d5db"><div class="card-title">Won't (this release)</div><div class="card-body">Explicitly excluded; high effort relative to current window</div></div>
+    </div>
+    <div class="callout"><strong>Warning</strong> Too many "Musts" means the exercise failed. Protect the Must category rigorously.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Stakeholder Mapping</h3>
+    <p>Map stakeholders on <strong>Power &times; Interest</strong> grid. Key questions:</p>
+    <ul>
+      <li>Who <em>decides</em>? Who <em>contributes</em>? Who <em>needs to know</em>?</li>
+      <li>Who can <em>accelerate</em>, <em>block</em>, or <em>reshape</em> the call?</li>
+      <li>Pre-wire key stakeholders before the decision meeting</li>
+    </ul>
+    <p><strong>DACI Framework:</strong> D = Driver (moves it forward), A = Approver (final call), C = Contributor (input), I = Informed (kept updated)</p>
+  </div>
+
+  <div class="topic">
+    <h3>Decision Memo Structure</h3>
+    <ol>
+      <li><strong>Context:</strong> Why is this decision happening now?</li>
+      <li><strong>Options:</strong> What were the alternatives considered?</li>
+      <li><strong>Recommendation:</strong> What did you decide and why?</li>
+      <li><strong>Risks:</strong> What could go wrong? Mitigation?</li>
+      <li><strong>Review date:</strong> When do we revisit?</li>
+    </ol>
+    <div class="takeaway">Strong product teams leave legible choices, durable rationale, and a trail that lets others understand why the roadmap moved.</div>
+  </div>
+</section>
+
+<!-- ===================== S12 ===================== -->
+<section class="session animate-in" id="s12">
+  <div class="session-header">
+    <div class="session-num">12</div>
+    <div class="session-title-block">
+      <h2>Roadmapping & Product Ops</h2>
+      <div class="subtitle">Outcome Roadmaps &middot; Now/Next/Later &middot; Cadence &middot; Governance &middot; RAID (Risks, Assumptions, Issues, Dependencies)</div>
+    </div>
+    <button class="section-done-btn" data-section="s12" onclick="toggleStudied(this)">Mark studied</button>
+  </div>
+
+  <div class="topic">
+    <h3>What a Roadmap Actually Does</h3>
+    <p>A roadmap is a <strong>communication device for strategic direction</strong>, not a guarantee sheet or feature promise list. It must achieve 4 things:</p>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">Signal Direction</div><div class="card-body">Turns themes into visible focus; connects strategy to small number of bets</div></div>
+      <div class="card teal"><div class="card-title">Show Trade-offs</div><div class="card-body">Now vs later is legible; portfolio comparisons become possible</div></div>
+      <div class="card lavender"><div class="card-title">Create Narrative</div><div class="card-body">Shared story for stakeholders; reduces rework and surprises</div></div>
+      <div class="card gold"><div class="card-title">Enable Review</div><div class="card-body">Becomes a management artifact; governance is explicit</div></div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Roadmap Types - One Does Not Fit All</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Type</th><th>Shows What</th><th>Best For</th></tr>
+        <tr><td><strong>Outcome roadmap</strong></td><td>Strategic change view (desired results)</td><td>Strategy translation, leadership alignment</td></tr>
+        <tr><td><strong>Feature roadmap</strong></td><td>Capability view (what capabilities being built)</td><td>Internal visibility, team-level alignment</td></tr>
+        <tr><td><strong>Release roadmap</strong></td><td>Launch view (what ships when)</td><td>GTM (Go-to-Market) coordination, sales/support readiness</td></tr>
+        <tr><td><strong>Portfolio roadmap</strong></td><td>Cross-product view</td><td>Leadership trade-offs across teams</td></tr>
+        <tr><td><strong>Platform roadmap</strong></td><td>Infrastructure/reusable capability view</td><td>Platform teams, dependency management</td></tr>
+      </table>
+    </div>
+    <div class="callout teal"><strong>Selection Logic</strong> Start with the audience &rarr; Clarify the decision the artifact supports &rarr; Choose the level of detail that matches &rarr; Use more than one type when needed.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Now / Next / Later Framework</h3>
+    <div class="card-grid">
+      <div class="card" style="border-color:var(--accent)"><div class="card-title">Now</div><div class="card-body">Current sprint/quarter - committed, well-defined outcomes with metrics</div></div>
+      <div class="card teal"><div class="card-title">Next</div><div class="card-body">Next 1–2 quarters - directional bets; still subject to learning</div></div>
+      <div class="card" style="border-color:#d1d5db"><div class="card-title">Later</div><div class="card-body">Horizon items; intentionally low certainty - avoid false precision</div></div>
+    </div>
+    <p style="margin-top:8px">The fastest way to raise roadmap quality: shift language from <strong>feature shipment</strong> to <strong>change creation</strong>.</p>
+  </div>
+
+  <div class="topic">
+    <h3>Product Ops Cadence</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Rhythm</th><th>Purpose</th><th>Key Artifacts</th></tr>
+        <tr><td>Weekly</td><td>Execution review, blocker resolution</td><td>Standup notes, decision log updates</td></tr>
+        <tr><td>Monthly</td><td>Roadmap review, intake processing</td><td>Metric review, roadmap updates, RAID log</td></tr>
+        <tr><td>Quarterly</td><td>Strategy review, OKR (Objectives & Key Results) check-in, kill criteria</td><td>Business review, roadmap reset, OKR scoring</td></tr>
+      </table>
+    </div>
+    <p><strong>RAID:</strong> R = Risks, A = Assumptions, I = Issues, D = Dependencies , track all four in a living log.</p>
+  </div>
+</section>
+
+<!-- ===================== S13 ===================== -->
+<section class="session animate-in" id="s13">
+  <div class="session-header">
+    <div class="session-num">13</div>
+    <div class="session-title-block">
+      <h2>PRDs, UX Collaboration & Quality</h2>
+      <div class="subtitle">PRD (Product Requirements Document) &middot; User Stories &middot; AC (Acceptance Criteria) &middot; Edge Cases &middot; NFRs (Non-Functional Requirements)</div>
+    </div>
+    <button class="section-done-btn" data-section="s13" onclick="toggleStudied(this)">Mark studied</button>
+  </div>
+
+  <div class="topic">
+    <h3>"Ready to Build" - What It Really Means</h3>
+    <div class="two-col">
+      <div class="card" style="border-color:#d1fae5">
+        <div class="card-title" style="color:var(--correct-fg)">Ready to Build &#10003;</div>
+        <div class="card-body">
+          <ul>
+            <li>Problem, desired outcome, and user are named clearly</li>
+            <li>Team knows what is in scope now, later, and not at all</li>
+            <li>Design intent is concrete enough that implementation trade-offs are visible</li>
+            <li>Quality expectations, analytics, accessibility (a11y), and support needs are explicit</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card" style="border-color:#fee2e2">
+        <div class="card-title" style="color:var(--accent)">Not Ready &#10007;</div>
+        <div class="card-body">
+          <ul>
+            <li>Goals are vague or conflict with other priorities</li>
+            <li>Stories exist but AC (Acceptance Criteria) and edge cases do not</li>
+            <li>Design and engineering making different assumptions</li>
+            <li>Testing, metrics, or support expectations postponed</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>PRD (Product Requirements Document) Structure</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Section</th><th>Why It Exists</th><th>Typical Contents</th></tr>
+        <tr><td>Context / Problem</td><td>Explain why the work matters now</td><td>User problem, business context, evidence, dependencies</td></tr>
+        <tr><td>Goals / Non-goals</td><td>Prevent scope drift and false assumptions</td><td>Desired outcomes, what success is, what this will NOT solve</td></tr>
+        <tr><td>Scope</td><td>Clarify the deliverable envelope</td><td>In scope, out of scope, phased delivery, constraints</td></tr>
+        <tr><td>Experience requirements</td><td>Describe what users should be able to do</td><td>Flows, states, design references, content rules</td></tr>
+        <tr><td>Quality + data requirements</td><td>Make execution measurable and testable</td><td>Acceptance criteria, analytics, NFRs, support, QA scenarios</td></tr>
+        <tr><td>Risks / Open questions</td><td>Expose uncertainty early</td><td>Edge cases, unresolved decisions, dependencies</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Acceptance Criteria Patterns</h3>
+    <div class="callout teal"><strong>Given / When / Then</strong> "Given [context], When [action], Then [observable result]" - for flow-based behavior</div>
+    <div class="callout gold"><strong>State-based</strong> For permissions, visibility, and transitions. Explicit thresholds for timeouts, messaging, empty / error behavior.</div>
+    <p>Strong AC (Acceptance Criteria) describes <strong>observable behavior in the user's context</strong>, covers success states + validation rules + failure states, and makes "done" agreeable across design, engineering, and QA (Quality Assurance).</p>
+  </div>
+
+  <div class="topic">
+    <h3>Edge Case Types (Classic Exam Question)</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Type</th><th>What to Ask</th><th>Example</th></tr>
+        <tr><td>Missing data</td><td>What if required info is absent or stale?</td><td>Import list but one email is invalid</td></tr>
+        <tr><td>Permissions</td><td>Who can see, edit, retry, or cancel?</td><td>Only admins can resend pending invites</td></tr>
+        <tr><td>System failure</td><td>What happens when API/dependency fails?</td><td>Save fails after network interruption</td></tr>
+        <tr><td>State mismatch</td><td>What if user returns later or uses another device?</td><td>Checklist shows completed state after mobile refresh</td></tr>
+        <tr><td>Abandon / retry</td><td>What if user leaves halfway through?</td><td>Draft setup progress persists for 24 hours</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>NFRs , Non-Functional Requirements</h3>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">Performance</div><div class="card-body">Response time, load time, throughput. Example: page loads in &lt;2s on standard broadband</div></div>
+      <div class="card teal"><div class="card-title">Security / Privacy</div><div class="card-body">Access control, data handling, auditability. Example: respects org permissions, logged for admin actions</div></div>
+      <div class="card lavender"><div class="card-title">Reliability</div><div class="card-body">Error handling, recovery, retries. Example: submission failures retryable without duplicates</div></div>
+      <div class="card gold"><div class="card-title">Scalability</div><div class="card-body">Volume and future load assumptions. Example: support batches of up to 500 teammates</div></div>
+    </div>
+    <div class="callout"><strong>NFR Rule</strong> NFRs (Non-Functional Requirements) prevent "it works" from being mistaken for "it's ready for production."</div>
+  </div>
+
+  <div class="topic">
+    <h3>Analytics Requirements in the PRD (Product Requirements Document)</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Need</th><th>Example</th></tr>
+        <tr><td>Primary outcome metric</td><td>% of new admins who invite 3 teammates in day 1</td></tr>
+        <tr><td>Funnel events</td><td>Checklist viewed &rarr; invite started &rarr; invite completed &rarr; project created</td></tr>
+        <tr><td>Properties / segments</td><td>Workspace size, plan type, device type, setup source</td></tr>
+        <tr><td>Experiment / rollout fields</td><td>Variant, feature flag state, beta cohort</td></tr>
+        <tr><td>Ownership</td><td>Analytics owner, event spec reviewer, dashboard owner</td></tr>
+      </table>
+    </div>
+    <div class="callout"><strong>Rule</strong> If a team cannot measure the change, it cannot learn from the release. Analytics requirements belong in the PRD - not in an afterthought.</div>
+  </div>
+</section>
+
+<!-- ===================== S15 ===================== -->
+<section class="session animate-in" id="s15">
+  <div class="session-header">
+    <div class="session-num">15</div>
+    <div class="session-title-block">
+      <h2>Enterprise, Platform & API Product Management</h2>
+      <div class="subtitle">Enterprise Motion &middot; Pilots &middot; SLAs (Service Level Agreements) &middot; Platform vs Product &middot; API (Application Programming Interface) Contracts &middot; DX (Developer Experience)</div>
+    </div>
+    <button class="section-done-btn" data-section="s15" onclick="toggleStudied(this)">Mark studied</button>
+  </div>
+
+  <div class="topic">
+    <h3>Why Enterprise PM Needs a Distinct Playbook</h3>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">Revenue Quality</div><div class="card-body">Enterprise deals are won/lost in pilots, security reviews, procurement, and renewal readiness - not just features.</div></div>
+      <div class="card teal"><div class="card-title">Leverage Model</div><div class="card-body">Platforms and APIs determine whether each new customer becomes bespoke work or reusable capability.</div></div>
+      <div class="card lavender"><div class="card-title">Cross-functional Gravity</div><div class="card-body">PM sits at intersection of engineering, security, solutions, legal, support, and sales. Convert ambiguity into contracts + rollout policies.</div></div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Key Terminology</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Term</th><th>Definition</th></tr>
+        <tr><td><strong>Enterprise motion</strong></td><td>Pilots, security review, procurement, rollout, and renewal around a deal</td></tr>
+        <tr><td><strong>Platform</strong></td><td>Reusable capability many teams or partners can configure and repeat</td></tr>
+        <tr><td><strong>Product surface</strong></td><td>End-user workflow customers directly use and pay for</td></tr>
+        <tr><td><strong>API (Application Programming Interface) contract</strong></td><td>Stable promise of resources, fields, auth, limits, errors, and behavior</td></tr>
+        <tr><td><strong>DX (Developer Experience)</strong></td><td>Developer Experience , how fast a developer can discover, test, troubleshoot, and launch</td></tr>
+        <tr><td><strong>Versioning</strong></td><td>Disciplined way to introduce change without breaking consumers</td></tr>
+        <tr><td><strong>SLO (Service Level Objective) vs SLA (Service Level Agreement)</strong></td><td>SLO = internal target; SLA = external promise that may carry remedies if missed</td></tr>
+        <tr><td><strong>Deprecation</strong></td><td>Still works, but customers are told to migrate on a defined timeline</td></tr>
+        <tr><td><strong>Sunset / EOL (End of Life)</strong></td><td>Capability is no longer supported or available</td></tr>
+        <tr><td><strong>Brownout</strong></td><td>Planned temporary disruption before cutoff to reveal hidden dependencies</td></tr>
+        <tr><td><strong>Ecosystem</strong></td><td>Partners, integrators, and add-ons that extend platform value</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Who Influences an Enterprise Product Decision</h3>
+    <div class="card-grid">
+      <div class="card"><div class="card-title">Economic Buyers</div><div class="card-body">Care about business value, payback, and risk transfer</div></div>
+      <div class="card teal"><div class="card-title">Technical Validators</div><div class="card-body">Care about architecture, security, data handling, integration fit</div></div>
+      <div class="card lavender"><div class="card-title">Operational Adopters</div><div class="card-body">Care about rollout effort, support burden, administration, change management</div></div>
+    </div>
+    <div class="callout gold"><strong>Key Insight</strong> The product must satisfy enough of ALL three groups to become contractable and renewable.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Enterprise Lifecycle</h3>
+    <div class="flow">
+      <div class="flow-step">Discovery / Qualification</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">Pilot + Security Review</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">Contracting</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">Rollout</div><div class="flow-arrow">&rarr;</div>
+      <div class="flow-step">Renewal</div>
+    </div>
+    <div class="callout"><strong>Pilot Best Practices</strong> Narrow scope + explicit success criteria + named assumptions to prove/disprove. Protect learning quality as much as customer excitement. Avoid agreeing to custom work that teaches nothing reusable.</div>
+  </div>
+
+  <div class="topic">
+    <h3>API (Application Programming Interface) Contract , What to Define</h3>
+    <ul>
+      <li><strong>Resources:</strong> Entities and their fields</li>
+      <li><strong>Auth:</strong> Authentication mechanism (OAuth , Open Authorization, API key, etc.)</li>
+      <li><strong>Rate limits:</strong> Per-client and per-endpoint limits</li>
+      <li><strong>Error codes:</strong> Standard error format and recovery guidance</li>
+      <li><strong>Versioning policy:</strong> How breaking vs non-breaking changes are handled</li>
+      <li><strong>Deprecation timeline:</strong> Advance notice + migration path + brownout plan</li>
+    </ul>
+    <div class="callout teal"><strong>API (Application Programming Interface) PM Rule</strong> An API contract is not about shipping endpoints. It's about durable contracts, DX (Developer Experience), and change management over time.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Platform vs Product Metrics (Common Exam Checkpoint)</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Product Metrics</div>
+        <div class="card-body">End-user adoption, activation, retention, NPS, feature usage, conversion</div>
+      </div>
+      <div class="card teal">
+        <div class="card-title">Platform Metrics</div>
+        <div class="card-body"># of consuming teams, API (Application Programming Interface) call volume, reuse rate, integration health, time-to-integration, ecosystem attach rate, duplicate building eliminated</div>
+      </div>
+    </div>
+    <div class="callout"><strong>Red Flag</strong> Many teams say they are "running a platform" while still only measuring end-user feature outcomes. Platform success = leverage: one investment helps many consumers repeatedly.</div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ===================== MCQ BANK ===================== -->
+<section class="session animate-in" id="mcq">
+  <div class="session-header">
+    <div class="session-num">&#10022;</div>
+    <div class="session-title-block">
+      <h2>MCQ Practice Bank</h2>
+      <div class="subtitle">20 High-probability Questions &middot; Click to answer, then reveal</div>
+    </div>
+  </div>
+
+  <div class="mcq-score-summary" id="mcqScore">
+    <div class="score-num" id="scoreNum">0/0</div>
+    <div class="score-label">Correct Answers</div>
+    <button class="mcq-reset-btn" onclick="resetMCQs()">Reset All Questions</button>
+  </div>
+
+  <div class="mcq" data-correct="b">
+    <div class="mcq-q">Q1. Which of the following is the strongest hypothesis?</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. Users will love the improved onboarding flow.</li>
+      <li class="correct" data-choice="b">B. If we add a first-step checklist, first-key-action completion will rise from 42% to 50% in 7 days.</li>
+      <li class="wrong" data-choice="c">C. AI should improve the new user experience.</li>
+      <li class="wrong" data-choice="d">D. People probably need more guidance.</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; B - Only B defines: user group, intervention, behavior, threshold, and time window. The others lack measurability or specificity.</div>
+  </div>
+
+  <div class="mcq" data-correct="b">
+    <div class="mcq-q">Q2. A team's product disappeared tomorrow. Customers would use spreadsheets + WhatsApp instead. In the competitive landscape, spreadsheets are classified as:</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. Direct competitors</li>
+      <li class="correct" data-choice="b">B. Alternatives (different category, same job)</li>
+      <li class="wrong" data-choice="c">C. Substitutes in the same category</li>
+      <li class="wrong" data-choice="d">D. Not relevant to positioning</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; B - Alternatives solve the same job differently (DIY, status quo, adjacent tools). They drive switching fear, not parity comparisons.</div>
+  </div>
+
+  <div class="mcq" data-correct="b">
+    <div class="mcq-q">Q3. The prioritization framework RICE stands for:</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. Reach, Impact, Cost, Efficiency</li>
+      <li class="correct" data-choice="b">B. Reach, Impact, Confidence, Effort</li>
+      <li class="wrong" data-choice="c">C. Revenue, Impact, Confidence, Execution</li>
+      <li class="wrong" data-choice="d">D. Reach, Implementation, Clarity, Effort</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; B - RICE = (Reach &times; Impact &times; Confidence) &divide; Effort</div>
+  </div>
+
+  <div class="mcq" data-correct="c">
+    <div class="mcq-q">Q4. You need to validate whether a premium AI service has demand, but nothing is built yet. Which MVP (Minimum Viable Product) type is best?</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. Prototype</li>
+      <li class="wrong" data-choice="b">B. Concierge</li>
+      <li class="correct" data-choice="c">C. Fake-door</li>
+      <li class="wrong" data-choice="d">D. Wizard of Oz</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; C - Fake-door: show the promise before capability exists to test demand/intent fast.</div>
+  </div>
+
+  <div class="mcq" data-correct="b">
+    <div class="mcq-q">Q5. Which metric type answers the question "Why did it happen?"</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. Descriptive</li>
+      <li class="correct" data-choice="b">B. Diagnostic</li>
+      <li class="wrong" data-choice="c">C. Predictive</li>
+      <li class="wrong" data-choice="d">D. Causal</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; B - Diagnostic (decomposition, regression, attribution) answers "Why did it happen?"</div>
+  </div>
+
+  <div class="mcq" data-correct="c">
+    <div class="mcq-q">Q6. SOM (Serviceable Obtainable Market) must be constrained by:</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. The total addressable market size</li>
+      <li class="wrong" data-choice="b">B. The number of direct competitors</li>
+      <li class="correct" data-choice="c">C. Your GTM capacity (pipeline, conversion, rollout)</li>
+      <li class="wrong" data-choice="d">D. Your current ARR</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; C - SOM = what you can WIN in 12-24 months, limited by GTM capacity - not just market share aspirations.</div>
+  </div>
+
+  <div class="mcq" data-correct="b">
+    <div class="mcq-q">Q7. In an A/B test, the abbreviation SRM stands for:</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. Sample Rate Measure</li>
+      <li class="correct" data-choice="b">B. Sample Ratio Mismatch</li>
+      <li class="wrong" data-choice="c">C. Statistical Risk Model</li>
+      <li class="wrong" data-choice="d">D. Segment Response Metric</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; B - SRM (Sample Ratio Mismatch) occurs when control/treatment split differs from intended allocation. Always check before reading results.</div>
+  </div>
+
+  <div class="mcq" data-correct="d">
+    <div class="mcq-q">Q8. Which qual research method is best when behavior unfolds over days/weeks with triggers that don't show in a single session?</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. Problem interviews</li>
+      <li class="wrong" data-choice="b">B. Contextual inquiry</li>
+      <li class="wrong" data-choice="c">C. Usability tests</li>
+      <li class="correct" data-choice="d">D. Diary study</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; D - Diary studies capture triggers and behaviors over time (10-20 participants), ideal when the job spans days or weeks.</div>
+  </div>
+
+  <div class="mcq" data-correct="a">
+    <div class="mcq-q">Q9. "TAM (Total Addressable Market) is $5 trillion" in a fintech deck is a red flag because:</div>
+    <ul class="mcq-options">
+      <li class="correct" data-choice="a">A. The boundary isn't defined by job-to-be-done; it's the whole industry</li>
+      <li class="wrong" data-choice="b">B. Fintech is too small to be meaningful</li>
+      <li class="wrong" data-choice="c">C. TAM should always be expressed in users, not dollars</li>
+      <li class="wrong" data-choice="d">D. The timeframe is not specified</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; A - "Fintech" is an industry, not a market. Real TAM must be defined by: job, buyer with budget, context, geo/timeframe, and substitutes.</div>
+  </div>
+
+  <div class="mcq" data-correct="b">
+    <div class="mcq-q">Q10. The difference between an SLO (Service Level Objective) and an SLA (Service Level Agreement) is:</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. SLO is for enterprise; SLA is for SMB</li>
+      <li class="correct" data-choice="b">B. SLO is an internal reliability target; SLA is an external promise that may carry remedies</li>
+      <li class="wrong" data-choice="c">C. SLO is stricter than SLA</li>
+      <li class="wrong" data-choice="d">D. They are interchangeable terms</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; B - SLO = internal target (operations). SLA = external promise, often commercial, with consequences if missed.</div>
+  </div>
+
+  <div class="mcq" data-correct="c">
+    <div class="mcq-q">Q11. Which prioritization framework is best when "waiting is expensive" and queue order (sequencing) matters?</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. RICE</li>
+      <li class="wrong" data-choice="b">B. Kano</li>
+      <li class="correct" data-choice="c">C. WSJF , Weighted Shortest Job First</li>
+      <li class="wrong" data-choice="d">D. MoSCoW</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; C - WSJF uses Cost of Delay &divide; Job Size, making it ideal for delivery programs where sequencing based on urgency and size matters.</div>
+  </div>
+
+  <div class="mcq" data-correct="c">
+    <div class="mcq-q">Q12. What does NRR (Net Revenue Retention) > 100% indicate?</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. Error in the revenue calculation</li>
+      <li class="wrong" data-choice="b">B. CAC is too high</li>
+      <li class="correct" data-choice="c">C. Existing customers are expanding faster than they churn</li>
+      <li class="wrong" data-choice="d">D. The product has reached market saturation</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; C - NRR (Net Revenue Retention) >100% means expansion revenue from existing customers exceeds churn + downgrades. This is the holy grail of SaaS.</div>
+  </div>
+
+  <div class="mcq" data-correct="b">
+    <div class="mcq-q">Q13. In a NSM (North Star Metric) tree for a cab booking app, "driver acceptance rate" is best classified as:</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. North Star Metric</li>
+      <li class="correct" data-choice="b">B. A driver metric (leading indicator)</li>
+      <li class="wrong" data-choice="c">C. A guardrail metric</li>
+      <li class="wrong" data-choice="d">D. A vanity metric</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; B - Driver metrics are leading indicators that causally influence the NSM (completed rides/active rider/week). Guardrails protect against harm (e.g., safety incidents).</div>
+  </div>
+
+  <div class="mcq" data-correct="b">
+    <div class="mcq-q">Q14. "Readiness is about execution clarity, not just strategic approval." This statement refers to:</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. The pilot approval process</li>
+      <li class="correct" data-choice="b">B. The "ready to build" standard for PRDs</li>
+      <li class="wrong" data-choice="c">C. OKR completion criteria</li>
+      <li class="wrong" data-choice="d">D. Launch approval gates</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; B - A feature idea can be strategically valid but still be unready. "Ready to build" requires execution clarity: AC (Acceptance Criteria), scope, analytics, NFRs (Non-Functional Requirements), and QA (Quality Assurance) scenarios all defined.</div>
+  </div>
+
+  <div class="mcq" data-correct="c">
+    <div class="mcq-q">Q15. Freemium conversion rate, CAC (Customer Acquisition Cost) payback period, and LTV (Lifetime Value) : CAC ratio are all examples of:</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. Acquisition metrics</li>
+      <li class="wrong" data-choice="b">B. Platform metrics</li>
+      <li class="correct" data-choice="c">C. Unit economics / business model health metrics</li>
+      <li class="wrong" data-choice="d">D. Engagement metrics</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; C - These are unit economics metrics that determine whether the business model is sustainable and scalable.</div>
+  </div>
+
+  <div class="mcq" data-correct="b">
+    <div class="mcq-q">Q16. "Insight theater" in product research refers to:</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. Presenting research in a theatrical setting</li>
+      <li class="correct" data-choice="b">B. Pretty quotes and themes that don't lead to decisions or actions</li>
+      <li class="wrong" data-choice="c">C. Sharing research insights with the executive team</li>
+      <li class="wrong" data-choice="d">D. A type of usability testing method</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; B - Insight theater = synthesis that looks good but doesn't change roadmap decisions. Real synthesis ends with: opportunity &rarr; hypothesis &rarr; experiment &rarr; metric.</div>
+  </div>
+
+  <div class="mcq" data-correct="b">
+    <div class="mcq-q">Q17. Which section of a PRD (Product Requirements Document) specifically prevents "trying to solve adjacent problems in the same release"?</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. Context / Problem</li>
+      <li class="correct" data-choice="b">B. Goals / Non-goals</li>
+      <li class="wrong" data-choice="c">C. Acceptance Criteria</li>
+      <li class="wrong" data-choice="d">D. Risks / Open Questions</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; B - Non-goals explicitly state what this work will NOT solve, preventing stakeholders from expanding scope mid-execution.</div>
+  </div>
+
+  <div class="mcq" data-correct="c">
+    <div class="mcq-q">Q18. An AI assistant product is being tested. The experience feels automated to users, but a team member is manually responding backstage. This MVP (Minimum Viable Product) type is:</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. A fake-door test</li>
+      <li class="wrong" data-choice="b">B. A concierge MVP</li>
+      <li class="correct" data-choice="c">C. A Wizard of Oz MVP</li>
+      <li class="wrong" data-choice="d">D. A prototype</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; C - Wizard of Oz: the front-stage experience feels automated but a human powers the backend. Best for testing trust in the automated experience before the automation is ready.</div>
+  </div>
+
+  <div class="mcq" data-correct="b">
+    <div class="mcq-q">Q19. In the SpendWise BMC (Business Model Canvas), what is the primary revenue model?</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. Usage-based pricing per transaction</li>
+      <li class="correct" data-choice="b">B. Freemium subscription (Free &rarr; Plus &rarr; Pro tiers)</li>
+      <li class="wrong" data-choice="c">C. Advertising revenue</li>
+      <li class="wrong" data-choice="d">D. One-time purchase</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; B - SpendWise uses Freemium Subscription: Free (1 bank, 3-month history) &rarr; Plus &pound;4.99/mo &rarr; Pro &pound;9.99/mo, with annual plans at 20% discount.</div>
+  </div>
+
+  <div class="mcq" data-correct="b">
+    <div class="mcq-q">Q20. "Deprecation" in API product management means:</div>
+    <ul class="mcq-options">
+      <li class="wrong" data-choice="a">A. The API is immediately unavailable</li>
+      <li class="correct" data-choice="b">B. The API still works, but customers are told to migrate on a defined timeline</li>
+      <li class="wrong" data-choice="c">C. A security vulnerability has been found in the API</li>
+      <li class="wrong" data-choice="d">D. The API version has been permanently retired</li>
+    </ul>
+    <button class="mcq-reveal-btn" onclick="revealMCQ(this)">Reveal Answer</button>
+    <div class="mcq-ans">&#10003; B - Deprecation &ne; Sunset. Deprecation = still functional + migration notice. Sunset/EOL = no longer supported or available.</div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ===================== CASE STUDY QUESTIONS ===================== -->
+<section class="session animate-in" id="cases">
+  <div class="session-header">
+    <div class="session-num">&#10022;</div>
+    <div class="session-title-block">
+      <h2>Case Study Questions & Model Answers</h2>
+      <div class="subtitle">Scenario-based MCQs (Multi-select) &middot; Escalation Judgment &middot; Sunk Cost &middot; Marketplace Diagnostic</div>
+    </div>
+  </div>
+
+  <!-- ===== CASE Q1: FINTECH PMF ===== -->
+  <div class="topic">
+    <h3>Case 1 , Fintech Retention & False PMF (Product-Market Fit) Signal</h3>
+    <div class="callout gold"><strong>Scenario</strong>
+      A fintech product has achieved strong retention among its first 2,000 users , D30 (Day 30) retention sits at 58%, well above the category benchmark of 31%. The founding team concludes they have PMF (Product-Market Fit) and begins aggressive paid acquisition, spending $180K in the first month.<br><br>
+      <strong>Results after 60 days:</strong><br>
+      &bull; New user D30 retention: 22%<br>
+      &bull; CAC (Customer Acquisition Cost) increased from $18 to $74<br>
+      &bull; First cohort retention remains stable at 57%<br><br>
+      The CEO says: <em>"We just need to optimize the ads to get better-fit users."</em>
+    </div>
+    <p><strong>Multi-select , pick 2 correct answers:</strong> As PM, what are the two most important things to investigate before authorizing further spend?</p>
+
+    <div class="card-grid">
+      <div class="card" style="border-color:#d1fae5">
+        <div class="card-title" style="color:var(--correct-fg)">A. &#10003; CORRECT</div>
+        <div class="card-body">Whether the original 2,000 users were a <strong>self-selected, high-motivation cohort</strong> whose behavior doesn't generalize to a paid acquisition audience , making early retention a misleading PMF signal</div>
+      </div>
+      <div class="card" style="border-color:#d1fae5">
+        <div class="card-title" style="color:var(--correct-fg)">B. &#10003; CORRECT</div>
+        <div class="card-body">Whether the <strong>onboarding experience was designed for users who already understood the product's value proposition</strong> and fails for cold-traffic users who lack that context</div>
+      </div>
+      <div class="card" style="border-color:#fee2e2">
+        <div class="card-title" style="color:var(--accent)">C. &#10007; WRONG</div>
+        <div class="card-body">Whether the ad creative and targeting need to be refined to attract users more similar to the original cohort</div>
+      </div>
+      <div class="card" style="border-color:#fee2e2">
+        <div class="card-title" style="color:var(--accent)">D. &#10007; WRONG</div>
+        <div class="card-body">Whether the $74 CAC is above industry benchmarks for the fintech category</div>
+      </div>
+    </div>
+
+    <div class="callout teal"><strong>Why A &amp; B</strong>
+      The core issue is <strong>whether early retention was a valid PMF signal or a cohort artifact</strong>. The first 2,000 users were likely early adopters , people who actively sought out the product, had high motivation, and may have already understood the problem space. Their 58% D30 retention reflects <em>their</em> engagement, not the market's.<br><br>
+      <strong>A</strong> investigates <em>who</em> those early users were. If they were self-selected (word-of-mouth, waitlist, Product Hunt, founder network), their behavior predicts nothing about cold paid-acquisition users. PMF with a self-selected cohort &ne; PMF with a general market audience.<br><br>
+      <strong>B</strong> investigates <em>what happens post-click</em>. If onboarding assumed users already knew why the product matters, cold-traffic users will churn at first friction. The 22% D30 retention suggests the activation funnel breaks for users without pre-existing context.<br><br>
+      <strong>Why not C?</strong> Ad optimization is a downstream tactic, not a root cause investigation. The CEO's instinct ("just optimize the ads") is the exact trap this question tests. Better ads can't fix a product that fails to activate cold users.<br><br>
+      <strong>Why not D?</strong> Comparing CAC to industry benchmarks is a surface-level check that doesn't diagnose the problem. A $74 CAC could be fine if LTV (Lifetime Value) supported it , but the question is about <em>why</em> retention collapsed, not whether the cost is "normal."
+    </div>
+
+    <div class="takeaway">Key lesson: Early cohort retention can be a <strong>survivorship bias trap</strong>. Always ask: "Would this metric hold if our users were strangers who found us through a paid ad?" If you can't answer yes with evidence, you don't have PMF , you have a fan club.</div>
+  </div>
+
+  <!-- ===== CASE Q2: MIGRATION ESCALATION ===== -->
+  <div class="topic">
+    <h3>Case 2 , Platform Migration Escalation Failure</h3>
+    <div class="callout gold"><strong>Scenario</strong>
+      A PM is leading a platform migration. The old system will be deprecated in 90 days. Three enterprise customers , accounting for 41% of ARR (Annual Recurring Revenue) , have not yet begun migration. Each has cited a different reason:<br><br>
+      &bull; <strong>Customer A:</strong> "We're waiting for your SSO (Single Sign-On) integration to be ready"<br>
+      &bull; <strong>Customer B:</strong> "Our legal team needs to review the new data processing agreement"<br>
+      &bull; <strong>Customer C:</strong> "We don't have internal bandwidth until Q3"<br><br>
+      The PM escalates to leadership: <em>"We have a migration risk."</em> Leadership responds: <em>"Just send them reminder emails."</em>
+    </div>
+    <p><strong>Single-select:</strong> What is the most accurate diagnosis of the PM's failure in this escalation?</p>
+
+    <div class="card-grid">
+      <div class="card" style="border-color:#fee2e2">
+        <div class="card-title" style="color:var(--accent)">A. &#10007; WRONG</div>
+        <div class="card-body">The PM escalated too early , 90 days is sufficient time and leadership's response is appropriate</div>
+      </div>
+      <div class="card" style="border-color:#d1fae5">
+        <div class="card-title" style="color:var(--correct-fg)">B. &#10003; CORRECT</div>
+        <div class="card-body">The PM presented a <strong>status update rather than a structured risk</strong>: the escalation lacked quantified business impact, root cause differentiation across the three accounts, and a proposed mitigation plan for each blocker</div>
+      </div>
+      <div class="card" style="border-color:#fee2e2">
+        <div class="card-title" style="color:var(--accent)">C. &#10007; WRONG</div>
+        <div class="card-body">The PM should have involved the account management team before escalating to leadership, since customer relationships are outside PM scope</div>
+      </div>
+      <div class="card" style="border-color:#fee2e2">
+        <div class="card-title" style="color:var(--accent)">D. &#10007; WRONG</div>
+        <div class="card-body">The 90-day deprecation timeline was set without adequate customer input, making the migration risk a planning failure rather than an execution failure</div>
+      </div>
+    </div>
+
+    <div class="callout teal"><strong>Why B</strong>
+      The PM said <em>"We have a migration risk"</em> , which is a <strong>status update, not an escalation</strong>. An effective escalation must include:<br><br>
+      <strong>1. Quantified business impact:</strong> "41% of ARR ($X.XM) is at risk if these 3 accounts don't migrate by [date]."<br>
+      <strong>2. Root-cause differentiation:</strong> Each customer has a <em>different</em> blocker , one is a product dependency (SSO), one is a legal/compliance process, one is a resourcing constraint. Treating them as one "risk" is lazy framing.<br>
+      <strong>3. Proposed mitigation per blocker:</strong><br>
+      &bull; Customer A: Ship SSO by day 60 or offer a workaround + extension<br>
+      &bull; Customer B: Pre-send the DPA (Data Processing Agreement) and have legal do a joint review call<br>
+      &bull; Customer C: Offer a dedicated migration engineer or a paid extension<br>
+      <strong>4. Decision needed:</strong> "I need approval for [specific resource/timeline/exception]."<br><br>
+      Leadership gave a weak response ("send reminders") because the PM gave them a weak input. <strong>The quality of the decision you get is bounded by the quality of the escalation you write.</strong><br><br>
+      <strong>Why not A?</strong> 90 days is NOT sufficient when blockers are structural (product dependency, legal process, resourcing). Time alone doesn't unblock these.<br>
+      <strong>Why not C?</strong> While account management should be involved, the PM failure was in escalation quality, not in who was involved.<br>
+      <strong>Why not D?</strong> While timeline planning matters, the question specifically asks about the escalation failure, not the planning process.
+    </div>
+
+    <div class="takeaway">Key lesson: Escalation &ne; status update. An escalation must include: <strong>quantified impact + differentiated root causes + proposed mitigations + specific decision needed</strong>. If leadership can respond with "just send emails," your escalation wasn't structured enough.</div>
+  </div>
+
+  <!-- ===== CASE Q3: SUNK COST ===== -->
+  <div class="topic">
+    <h3>Case 3 , Sunk Cost Fallacy in Feature Development</h3>
+    <div class="callout gold"><strong>Scenario</strong>
+      A PM is three months into building a new enterprise reporting feature. Engineering has invested ~600 hours. During a routine customer advisory call, the PM learns that two of the five design partners have recently standardized on a competing tool for reporting and no longer plan to use this feature even if built.<br><br>
+      The remaining three design partners express moderate interest but none have committed to using it post-launch.<br><br>
+      The PM says: <em>"We're too far in to stop now."</em>
+    </div>
+    <p><strong>Multi-select , pick 2 correct answers:</strong> What should the PM do?</p>
+
+    <div class="card-grid">
+      <div class="card" style="border-color:#d1fae5">
+        <div class="card-title" style="color:var(--correct-fg)">A. &#10003; CORRECT</div>
+        <div class="card-body">Treat the sunk cost as <strong>irrelevant to the forward-looking decision</strong> , the question is whether the expected value of completing the feature justifies the remaining investment, not whether the past investment is recovered</div>
+      </div>
+      <div class="card" style="border-color:#fee2e2">
+        <div class="card-title" style="color:var(--accent)">B. &#10007; WRONG</div>
+        <div class="card-body">Immediately kill the initiative to stop further resource drain, since two of five design partners have dropped out</div>
+      </div>
+      <div class="card" style="border-color:#d1fae5">
+        <div class="card-title" style="color:var(--correct-fg)">C. &#10003; CORRECT</div>
+        <div class="card-body">Run an <strong>explicit reassessment</strong>: revalidate demand with the remaining three partners, identify whether the feature has a viable ICP (Ideal Customer Profile) beyond the original design partners, and model the revised business case before deciding</div>
+      </div>
+      <div class="card" style="border-color:#fee2e2">
+        <div class="card-title" style="color:var(--accent)">D. &#10007; WRONG</div>
+        <div class="card-body">Complete the feature as scoped since stopping mid-build creates technical debt and team morale issues that outweigh the demand uncertainty</div>
+      </div>
+    </div>
+
+    <div class="callout teal"><strong>Why A &amp; C</strong>
+      <strong>A is the mindset correction.</strong> "We're too far in to stop" is the textbook sunk cost fallacy. The 600 hours are spent regardless , they cannot be recovered. The only rational question is: <em>"Given what we know NOW, does the expected value of completing this feature justify the REMAINING cost?"</em> Past investment is irrelevant to forward-looking decisions.<br><br>
+      <strong>C is the action step.</strong> Recognizing sunk cost isn't enough , you need a structured reassessment:<br>
+      &bull; <strong>Revalidate remaining partners:</strong> "Moderate interest" &ne; commitment. Get explicit: will they deploy it? When? What's the activation metric?<br>
+      &bull; <strong>Expand the ICP search:</strong> Is there demand beyond the original 5 design partners? Check support tickets, feature requests, competitor analysis.<br>
+      &bull; <strong>Model the revised business case:</strong> With 2/5 partners gone and 3 uncommitted, what's the realistic adoption? Does it still justify the remaining engineering weeks?<br><br>
+      <strong>Why not B?</strong> Immediately killing is also reactive. You might discover the remaining 3 partners have strong intent, or that the feature serves a broader market. The right response is <em>structured reassessment</em>, not a knee-jerk kill.<br>
+      <strong>Why not D?</strong> This is the sunk cost fallacy dressed in operational language. "Technical debt" and "morale" are real concerns but don't justify completing a feature nobody will use. Shipping unused features creates <em>more</em> long-term debt (maintenance, complexity, support).
+    </div>
+
+    <div class="takeaway">Key lesson: When new evidence challenges the original thesis, <strong>run an explicit reassessment , don't default to either "keep going" or "kill it."</strong> The right framework: (1) Acknowledge sunk costs are irrelevant, (2) Revalidate demand with evidence, (3) Model the forward-looking business case, (4) Make the decision with fresh eyes.</div>
+  </div>
+
+  <!-- ===== CASE Q4: MARKETPLACE DIAGNOSTIC (DESCRIPTIVE) ===== -->
+  <div class="topic">
+    <h3>Case 4 , B2B (Business-to-Business) Marketplace Health Diagnostic</h3>
+    <div class="callout gold"><strong>Full Scenario</strong>
+      A venture-backed B2B marketplace connects independent legal consultants (supply) with growing startups and SMBs (Small &amp; Medium Businesses) that need on-demand legal guidance (demand). The platform charges a 20% take rate on completed engagements. Over the past year, the company grew GMV (Gross Merchandise Value) 3&times; through aggressive consultant acquisition and paid demand-side campaigns.<br><br>
+      <strong>However, the business is now showing stress:</strong><br>
+      &bull; Repeat buyer rate dropped from 44% &rarr; 27% in two quarters<br>
+      &bull; Average consultant utilization fell to 31% (despite more supply than ever)<br>
+      &bull; Support tickets related to "consultant quality" have tripled<br>
+      &bull; NPS (Net Promoter Score) among buyers: 18 | Consultant NPS: -4<br>
+      &bull; Finance: CAC (Customer Acquisition Cost) rose 2.4&times;, LTV (Lifetime Value) declined<br><br>
+      <strong>Stakeholder opinions:</strong><br>
+      &bull; CEO: "We're becoming a race to the bottom on price"<br>
+      &bull; Head of Supply: "We need more supply"<br>
+      &bull; Head of Demand: "We need better search and matching"<br>
+      &bull; CTO: "Let's rebuild the matching algorithm"<br>
+      &bull; CFO: "Raise the take rate"<br><br>
+      <em>You are the PM responsible for marketplace health and growth.</em>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Model Answer , Part 1: Problem Framing Using Marketplace Dynamics</h3>
+    <p>The symptoms (falling repeat rate, rising CAC, collapsing NPS) are <strong>not independent problems , they are outputs of a marketplace in quality decay</strong>. To diagnose correctly, separate three distinct failure modes:</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title">Supply-Side Issues</div>
+        <div class="card-body">
+          &bull; Utilization at 31% means <strong>oversupply relative to demand</strong><br>
+          &bull; Consultant NPS at -4 suggests frustration (idle inventory, price competition, poor lead quality)<br>
+          &bull; Undifferentiated supply floods the marketplace, lowering perceived quality
+        </div>
+      </div>
+      <div class="card teal">
+        <div class="card-title">Demand-Side Issues</div>
+        <div class="card-body">
+          &bull; Repeat buyer rate halved (44% &rarr; 27%) = <strong>trust erosion</strong><br>
+          &bull; "Consultant quality" tickets tripled = buyers aren't getting matched to the right supply<br>
+          &bull; Buyer NPS at 18 = passive at best , no organic growth loop
+        </div>
+      </div>
+      <div class="card lavender">
+        <div class="card-title">Match Quality / Platform Issues</div>
+        <div class="card-body">
+          &bull; The marketplace is <strong>growing GMV but destroying match quality</strong><br>
+          &bull; More supply + undifferentiated matching = buyers see a commodity, not a curated service<br>
+          &bull; The take rate isn't the issue , <strong>value delivered per transaction</strong> is declining
+        </div>
+      </div>
+    </div>
+
+    <div class="callout"><strong>Core Diagnosis</strong> This is a <strong>match-quality crisis</strong> masked by GMV growth. The marketplace prioritized volume (more consultants, more buyers) without ensuring each match created value. The result: supply is diluted, buyers are disappointed, and the platform is losing its position as a trusted intermediary.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Model Answer , Part 2: Data & Signals to Pull First</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Data Point</th><th>What It Tells You</th><th>Where to Get It</th></tr>
+        <tr><td><strong>Repeat rate by consultant quality tier</strong></td><td>Are high-quality consultants driving repeat business? Is the drop concentrated in matches with low-rated supply?</td><td>Transaction + rating data</td></tr>
+        <tr><td><strong>Match-to-completion rate</strong></td><td>What % of matches result in a completed engagement vs. abandonment?</td><td>Funnel analytics</td></tr>
+        <tr><td><strong>Time-to-first-response / time-to-match</strong></td><td>Is matching speed degrading despite more supply?</td><td>Platform event logs</td></tr>
+        <tr><td><strong>Support ticket text clustering</strong></td><td>What specifically are "quality" complaints about , expertise mismatch? Communication? Deliverable quality?</td><td>Support / NLP (Natural Language Processing) clustering</td></tr>
+        <tr><td><strong>Consultant cohort analysis</strong></td><td>Are recently onboarded consultants rated lower than the original cohort? Is aggressive supply acquisition lowering the quality bar?</td><td>Cohort + rating data</td></tr>
+        <tr><td><strong>Buyer segment retention</strong></td><td>Which buyer segments still have high repeat rates? Where is value being created?</td><td>Segment-level retention curves</td></tr>
+        <tr><td><strong>Revenue concentration / Pareto</strong></td><td>What % of GMV comes from top 20% of consultants? Are they being utilized or buried?</td><td>Revenue + utilization data</td></tr>
+        <tr><td><strong>Disintermediation signals</strong></td><td>Are buyers and consultants transacting off-platform after first match?</td><td>Repeat patterns, payment data, survey</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Model Answer , Part 3: Marketplace Health Metrics Beyond GMV</h3>
+    <p>GMV alone is a vanity metric for a marketplace. True marketplace health requires measuring:</p>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title">Liquidity</div>
+        <div class="card-body"><strong>Can supply and demand find each other quickly?</strong><br>&bull; Time-to-match<br>&bull; Search-to-booking conversion<br>&bull; % of buyer requests that get at least 1 qualified response within 24h</div>
+      </div>
+      <div class="card teal">
+        <div class="card-title">Match Quality</div>
+        <div class="card-body"><strong>Are matches creating value for both sides?</strong><br>&bull; Post-engagement rating (both sides)<br>&bull; Repeat engagement rate with same consultant<br>&bull; NPS (Net Promoter Score) by engagement type</div>
+      </div>
+      <div class="card lavender">
+        <div class="card-title">Trust Signals</div>
+        <div class="card-body"><strong>Do participants trust the platform?</strong><br>&bull; Dispute rate &amp; resolution satisfaction<br>&bull; Off-platform leakage rate<br>&bull; Willingness to recommend (NPS)<br>&bull; Return rate after a bad experience</div>
+      </div>
+      <div class="card gold">
+        <div class="card-title">Unit Economics Health</div>
+        <div class="card-body"><strong>Is each transaction sustainable?</strong><br>&bull; Revenue per match (not per signup)<br>&bull; LTV (Lifetime Value) by buyer cohort<br>&bull; CAC payback at a per-segment level<br>&bull; Consultant earnings vs. opportunity cost</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Model Answer , Part 4: Segmentation &mdash; Where Value Is Created vs. Destroyed</h3>
+    <div class="two-col">
+      <div class="card" style="border-color:#d1fae5">
+        <div class="card-title" style="color:var(--correct-fg)">Supply Segmentation</div>
+        <div class="card-body">
+          <strong>Segment by:</strong> specialization depth, rating, utilization, tenure, repeat-client rate<br><br>
+          <strong>Hypothesis:</strong> A small cohort of high-quality, specialized consultants drives most repeat business and buyer satisfaction. The recently acquired long-tail supply is diluting match quality, confusing buyers, and depressing everyone's utilization.
+        </div>
+      </div>
+      <div class="card" style="border-color:#d1fae5">
+        <div class="card-title" style="color:var(--correct-fg)">Demand Segmentation</div>
+        <div class="card-body">
+          <strong>Segment by:</strong> company stage, legal need type, engagement frequency, spend tier, retention status<br><br>
+          <strong>Hypothesis:</strong> Startups with recurring legal needs (contracts, IP, fundraising) retain well when matched with specialists. One-off, low-value requests churn regardless and inflate CAC without generating LTV.
+        </div>
+      </div>
+    </div>
+    <div class="callout"><strong>Key Insight</strong> Value is likely concentrated in a specific supply &times; demand intersection: <strong>specialized consultants matched to repeat-need buyers</strong>. The rest is noise that costs money and erodes quality signals.</div>
+  </div>
+
+  <div class="topic">
+    <h3>Model Answer , Part 5: Hypotheses & How to Test Them</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Hypothesis</th><th>Test Method</th><th>Success Signal</th></tr>
+        <tr><td><strong>H1:</strong> Aggressive supply onboarding lowered average quality, causing buyer churn</td><td>Compare buyer retention &amp; NPS when matched with pre-2024 vs. post-2024 consultants</td><td>Pre-2024 matches show &gt;2&times; repeat rate</td></tr>
+        <tr><td><strong>H2:</strong> Matching algorithm doesn't weight specialization, causing expertise mismatches</td><td>Audit 50 "quality complaint" tickets; categorize mismatch type (expertise, communication, price)</td><td>&gt;60% are expertise mismatch</td></tr>
+        <tr><td><strong>H3:</strong> Low-intent buyers (one-off needs) depress metrics and aren't worth the CAC</td><td>Segment buyer cohorts by intent (recurring legal need vs. one-time); compare LTV and repeat rate</td><td>Recurring-need buyers have 3&times;+ LTV</td></tr>
+        <tr><td><strong>H4:</strong> Top consultants are demoralized by low utilization and price competition, at risk of leaving</td><td>Survey top-20% consultants by revenue; interview 10 about satisfaction and alternatives</td><td>&gt;30% considering leaving the platform</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Model Answer , Part 6: Prioritized Interventions (Top 3)</h3>
+    <div class="card-grid">
+      <div class="card" style="border-color:var(--accent)">
+        <div class="card-title" style="color:var(--accent)">Intervention 1: Supply Quality Gate</div>
+        <div class="card-body">
+          <strong>What:</strong> Introduce a quality tier system. New consultants enter a "provisional" tier with limited visibility. Promotion to "verified" requires: rating threshold, response time, and completion rate.<br><br>
+          <strong>Why:</strong> Stops the dilution problem at source. Protects buyer experience. Gives top consultants differentiation and visibility.<br><br>
+          <strong>Metric:</strong> Buyer repeat rate on verified-tier matches vs. provisional
+        </div>
+      </div>
+      <div class="card teal" style="border-color:var(--teal)">
+        <div class="card-title" style="color:var(--teal)">Intervention 2: Specialization-Weighted Matching</div>
+        <div class="card-body">
+          <strong>What:</strong> Rebuild matching to prioritize specialization fit over availability. Add structured intake (legal need type, industry, urgency) and match against consultant expertise tags.<br><br>
+          <strong>Why:</strong> The #1 quality complaint is likely expertise mismatch. Better matching &rarr; higher satisfaction &rarr; higher repeat rate &rarr; higher LTV.<br><br>
+          <strong>Metric:</strong> Post-match NPS, repeat engagement rate, quality ticket volume
+        </div>
+      </div>
+      <div class="card gold" style="border-color:var(--gold)">
+        <div class="card-title" style="color:var(--gold)">Intervention 3: Demand-Side Segment Focus</div>
+        <div class="card-body">
+          <strong>What:</strong> Shift paid acquisition from broad targeting to high-LTV segments only (startups with recurring legal needs: contracts, IP, fundraising). Reduce or stop acquiring one-off, low-value demand.<br><br>
+          <strong>Why:</strong> CAC rose 2.4&times; because acquisition was untargeted. Focusing on high-LTV segments improves payback and match quality.<br><br>
+          <strong>Metric:</strong> CAC payback period, D30 &amp; D90 repeat rate for new cohort
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Model Answer , Part 7: Navigating Short-Term GMV vs. Long-Term Health</h3>
+    <p>This is the central tension. Every stakeholder is proposing a fix that protects their domain but may worsen the system:</p>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Stakeholder</th><th>Proposal</th><th>Risk</th></tr>
+        <tr><td>CEO</td><td>"Race to bottom on price"</td><td>Correct observation, but the cause is quality dilution, not pricing</td></tr>
+        <tr><td>Head of Supply</td><td>"More supply"</td><td>More supply <em>without quality gates</em> accelerates the death spiral</td></tr>
+        <tr><td>Head of Demand</td><td>"Better search/matching"</td><td>Partially right, but matching can't fix bad supply</td></tr>
+        <tr><td>CTO</td><td>"Rebuild algorithm"</td><td>Algorithm rebuild is 3–6 months; structured intake can ship in weeks</td></tr>
+        <tr><td>CFO</td><td>"Raise take rate"</td><td>Raising take rate when NPS is 18 and -4 will accelerate churn on both sides</td></tr>
+      </table>
+    </div>
+    <div class="callout teal"><strong>Navigation Strategy</strong>
+      <strong>Short-term (protect GMV):</strong> Don't remove supply overnight , tier it. Give top consultants premium visibility immediately. This protects GMV while improving match quality at the top.<br><br>
+      <strong>Medium-term (bend the curve):</strong> Ship specialization-weighted matching + demand segment focus. These reduce CAC and improve retention within 1–2 quarters.<br><br>
+      <strong>Long-term (rebuild trust):</strong> Earn the right to raise take rate by first demonstrating better outcomes. Higher buyer satisfaction &rarr; higher willingness to pay &rarr; sustainable take-rate increase.<br><br>
+      <strong>What to STOP doing:</strong> Stop indiscriminate supply acquisition. Stop broad paid demand campaigns. Stop measuring success by GMV alone.
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Model Answer , Part 8: 90-Day Plan &amp; Executive Recommendation</h3>
+    <div class="card-grid">
+      <div class="card" style="border-color:var(--accent)">
+        <div class="card-title">Weeks 1–2: Diagnose</div>
+        <div class="card-body">
+          &bull; Pull all data from Part 2 (segmented retention, quality tickets, consultant cohort analysis)<br>
+          &bull; Run hypothesis tests H1–H4<br>
+          &bull; Interview 10 top consultants + 10 churned buyers<br>
+          &bull; Deliverable: Diagnostic memo with root cause attribution
+        </div>
+      </div>
+      <div class="card teal">
+        <div class="card-title">Weeks 3–6: Intervene</div>
+        <div class="card-body">
+          &bull; Launch supply quality tiers (provisional / verified / expert)<br>
+          &bull; Ship structured intake form for demand-side (need type, industry, urgency)<br>
+          &bull; Shift 60% of demand acquisition budget to high-LTV segments<br>
+          &bull; Pause new supply acquisition until quality gates are live
+        </div>
+      </div>
+      <div class="card lavender">
+        <div class="card-title">Weeks 7–10: Measure</div>
+        <div class="card-body">
+          &bull; Track: repeat rate by tier, match NPS, quality ticket volume, CAC payback by segment<br>
+          &bull; Run A/B: specialization-weighted matching vs. current algorithm<br>
+          &bull; Survey top consultants: satisfaction + retention intent
+        </div>
+      </div>
+      <div class="card gold">
+        <div class="card-title">Weeks 11–13: Readout &amp; Scale</div>
+        <div class="card-body">
+          &bull; Executive readout: what worked, what didn't, revised marketplace health scorecard<br>
+          &bull; Decision: scale verified-tier matching or iterate<br>
+          &bull; Revised 6-month roadmap tied to health metrics, not GMV alone<br>
+          &bull; Recommendation on take-rate adjustment (only if NPS has improved)
+        </div>
+      </div>
+    </div>
+
+    <div class="formula">
+      <span class="label">Executive Recommendation (Summary)</span>
+      Our marketplace is in a quality crisis disguised as growth. GMV tripled but match quality collapsed , repeat buyers halved, quality complaints tripled, and both sides of the marketplace are unhappy. The root cause is undifferentiated supply growth without quality gates, combined with untargeted demand acquisition.<br><br>
+      I recommend: (1) Implement supply quality tiers immediately, (2) Ship specialization-weighted matching within 6 weeks, (3) Refocus acquisition on high-LTV demand segments. We should STOP indiscriminate supply acquisition and STOP measuring success by GMV alone. I'll present a diagnostic readout in 2 weeks and intervention results at the 90-day mark.
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ===================== TEMPLATES ===================== -->
+<section class="session animate-in" id="templates">
+  <div class="session-header">
+    <div class="session-num">&#10022;</div>
+    <div class="session-title-block">
+      <h2>Quick Reference Templates</h2>
+      <div class="subtitle">Copy-paste structures for descriptive exam answers</div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Positioning Statement Template</h3>
+    <div class="formula">
+      <span class="label">Use this in any positioning question</span>
+      For [specific ICP , Ideal Customer Profile / target segment],<br>
+      who see us as [category / type of solution],<br>
+      we help them [achieve specific outcome]<br>
+      because [our mechanism / unique capability],<br>
+      unlike [top alternative], we [trade-off / focus / what we refuse to do].
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Problem Statement Template</h3>
+    <div class="formula">
+      <span class="label">Problem Framing</span>
+      [Target segment] struggles with [specific pain] when [context/trigger],<br>
+      resulting in [measurable impact / consequence].<br>
+      Current alternatives [what they use today] fail because [why they're inadequate].
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Strong Hypothesis Template</h3>
+    <div class="formula">
+      <span class="label">Discovery Hypothesis</span>
+      We believe [target user] experiences [problem/job].<br>
+      If we [specific intervention],<br>
+      then [behavioral metric] will [improve/increase/decrease]<br>
+      by [specific amount] within [time window].
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Decision Memo Template (1-page)</h3>
+    <div class="formula">
+      <span class="label">Decision Memo Structure</span>
+      CONTEXT: Why does this decision matter now?<br>
+      OPTIONS: Option A | Option B | Option C<br>
+      RECOMMENDATION: We recommend [X] because [evidence + rationale]<br>
+      TRADE-OFFS: What we gain vs what we sacrifice<br>
+      RISKS: What could go wrong + mitigation<br>
+      REVIEW DATE: When to revisit this decision
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>RICE (Reach, Impact, Confidence, Effort) Scoring</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Initiative</th><th>Reach</th><th>Impact</th><th>Confidence</th><th>Effort</th><th>RICE Score</th></tr>
+        <tr><td>[Your item]</td><td># users/period</td><td>0.25–3.0</td><td>0.5–1.0</td><td>person-weeks</td><td>R&times;I&times;C&divide;E</td></tr>
+      </table>
+    </div>
+    <p>Common impact scale: 0.25 = minimal, 0.5 = low, 1 = medium, 2 = high, 3 = massive</p>
+  </div>
+
+  <div class="topic">
+    <h3>Key Formulas to Memorize</h3>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title">RICE (Reach, Impact, Confidence, Effort)</div>
+        <div class="card-body" style="font-family:'JetBrains Mono',monospace">= (R &times; I &times; C) &divide; E</div>
+      </div>
+      <div class="card teal">
+        <div class="card-title">WSJF (Weighted Shortest Job First)</div>
+        <div class="card-body" style="font-family:'JetBrains Mono',monospace">= Cost of Delay &divide; Job Size</div>
+      </div>
+      <div class="card lavender">
+        <div class="card-title">LTV (Lifetime Value)</div>
+        <div class="card-body" style="font-family:'JetBrains Mono',monospace">= ARPU (Avg. Revenue Per User) &times; Margin% &divide; Churn Rate</div>
+      </div>
+      <div class="card gold">
+        <div class="card-title">NRR (Net Revenue Retention)</div>
+        <div class="card-body" style="font-family:'JetBrains Mono',monospace">= (Start MRR (Monthly Recurring Revenue) + Expansion - Downgrades - Churn) &divide; Start MRR</div>
+      </div>
+      <div class="card mint">
+        <div class="card-title">Market Size</div>
+        <div class="card-body" style="font-family:'JetBrains Mono',monospace">= # Customers &times; Revenue per Customer</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Stickiness</div>
+        <div class="card-body" style="font-family:'JetBrains Mono',monospace">= DAU (Daily Active Users) &divide; MAU (Monthly Active Users)</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Frameworks Quick-Reference Card</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Framework</th><th>Use For</th><th>Key Question It Answers</th></tr>
+        <tr><td>RICE (Reach, Impact, Confidence, Effort) / ICE (Impact, Confidence, Ease) / PIE (Potential, Importance, Ease)</td><td>Backlog prioritization scoring</td><td>Which option has best value per effort?</td></tr>
+        <tr><td>WSJF (Weighted Shortest Job First)</td><td>Delivery queue sequencing</td><td>Which should we do first given cost of delay?</td></tr>
+        <tr><td>MoSCoW (Must, Should, Could, Won't)</td><td>Release scope negotiation</td><td>What must ship vs. what can wait?</td></tr>
+        <tr><td>Kano</td><td>Feature category analysis</td><td>Must-have vs performance vs delight?</td></tr>
+        <tr><td>TAM (Total Addressable Market) / SAM (Serviceable Addressable) / SOM (Serviceable Obtainable)</td><td>Market sizing</td><td>How big is the prize? What can we realistically win?</td></tr>
+        <tr><td>AARRR (Acquisition, Activation, Retention, Revenue, Referral)</td><td>Growth funnel metrics</td><td>Where in the funnel is the biggest drop?</td></tr>
+        <tr><td>HEART (Happiness, Engagement, Adoption, Retention, Task success)</td><td>UX (User Experience) quality metrics</td><td>Is the user experience improving?</td></tr>
+        <tr><td>DACI (Driver, Approver, Contributor, Informed)</td><td>Decision roles clarity</td><td>Who decides, contributes, and is informed?</td></tr>
+        <tr><td>JTBD (Jobs-to-be-Done)</td><td>Problem framing</td><td>What progress is the user trying to make?</td></tr>
+        <tr><td>Now/Next/Later</td><td>Roadmap communication</td><td>What are we doing and when, at right precision?</td></tr>
+        <tr><td>BMC (Business Model Canvas)</td><td>Business model design</td><td>How does the whole system create and capture value?</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="topic">
+    <h3>Last-Minute Exam Tips</h3>
+    <div class="callout gold">
+      <strong>For Descriptive Questions</strong>
+      Always structure answers with: (1) Define the concept, (2) Explain the reasoning/why it matters, (3) Give a concrete example, (4) Note common mistakes or trade-offs. Use frameworks but always explain the "why" behind them.
+    </div>
+    <div class="callout teal">
+      <strong>For MCQs</strong>
+      Watch for: "competitor vs alternative" traps &middot; Output vs outcome language &middot; SLO (Service Level Objective) vs SLA (Service Level Agreement) &middot; Deprecation vs Sunset &middot; Strong hypothesis = all 5 elements (user, intervention, behavior, metric, time window)
+    </div>
+    <div class="callout">
+      <strong>SpendWise Reference</strong>
+      Your course uses SpendWise (AI expense tracker) as a running example. Know: BMC (Business Model Canvas) structure, Story Map (Release 1=Must, Release 2=Should, Release 3=Nice), pricing tiers (Free/Plus/Pro), key assumptions (8–12% conversion, &lt;6mo CAC (Customer Acquisition Cost) payback, &gt;3:1 LTV (Lifetime Value) : CAC ratio).
+    </div>
+  </div>
+</section>
+
+</main>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0})" title="Back to top">&#8593;</button>
+
+<footer>
+  PM Exam Notes &middot; Sessions 2–15 &middot; Compiled from course materials &middot; All frameworks are for academic exam use
+</footer>
+
+<script>
+(function() {
+  // --- DARK MODE ---
+  const THEME_KEY = 'pm-notes-theme';
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    const btn = document.getElementById('themeBtn');
+    btn.textContent = theme === 'dark' ? '\u2600' : '\u263D';
+    localStorage.setItem(THEME_KEY, theme);
+  }
+  const saved = localStorage.getItem(THEME_KEY);
+  if (saved) applyTheme(saved);
+  else if (window.matchMedia('(prefers-color-scheme: dark)').matches) applyTheme('dark');
+
+  window.toggleDarkMode = function() {
+    const current = document.documentElement.getAttribute('data-theme');
+    applyTheme(current === 'dark' ? 'light' : 'dark');
+  };
+
+  // --- SCROLL PROGRESS ---
+  const progressBar = document.getElementById('scrollProgress');
+  const backToTop = document.getElementById('backToTop');
+  window.addEventListener('scroll', function() {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = h > 0 ? (window.scrollY / h) * 100 : 0;
+    progressBar.style.width = pct + '%';
+    backToTop.classList.toggle('visible', window.scrollY > 400);
+  }, { passive: true });
+
+  // --- ACTIVE NAV (IntersectionObserver) ---
+  const sections = document.querySelectorAll('.session[id]');
+  const navLinks = document.querySelectorAll('nav a[data-nav]');
+  const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        navLinks.forEach(function(l) { l.classList.remove('active'); });
+        const active = document.querySelector('nav a[data-nav="' + entry.target.id + '"]');
+        if (active) {
+          active.classList.add('active');
+          active.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+        }
+      }
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  sections.forEach(function(s) { observer.observe(s); });
+
+  // --- SCROLL ANIMATIONS ---
+  const animObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(e) {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        animObserver.unobserve(e.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -60px 0px' });
+  document.querySelectorAll('.animate-in').forEach(function(el) { animObserver.observe(el); });
+
+  // --- STUDY PROGRESS ---
+  const STUDY_KEY = 'pm-notes-studied';
+  function getStudied() {
+    try { return JSON.parse(localStorage.getItem(STUDY_KEY)) || {}; } catch(e) { return {}; }
+  }
+  function saveStudied(data) { localStorage.setItem(STUDY_KEY, JSON.stringify(data)); }
+
+  function updateProgress() {
+    var studied = getStudied();
+    var allSections = ['s2','s3','s4','s5','s6','s7','s9','s10','s11','s12','s13','s15'];
+    var done = 0;
+    allSections.forEach(function(s) { if (studied[s]) done++; });
+    var pct = Math.round((done / allSections.length) * 100);
+    document.getElementById('progressPct').textContent = pct + '%';
+    document.getElementById('progressFill').style.width = pct + '%';
+
+    document.querySelectorAll('.section-done-btn').forEach(function(btn) {
+      var sec = btn.getAttribute('data-section');
+      if (studied[sec]) {
+        btn.classList.add('done');
+        btn.textContent = 'Studied \u2713';
+      } else {
+        btn.classList.remove('done');
+        btn.textContent = 'Mark studied';
+      }
+    });
+
+    document.querySelectorAll('.toc a[data-section]').forEach(function(a) {
+      var sec = a.getAttribute('data-section');
+      a.classList.toggle('studied', !!studied[sec]);
+    });
+  }
+
+  window.toggleStudied = function(btn) {
+    var sec = btn.getAttribute('data-section');
+    var studied = getStudied();
+    studied[sec] = !studied[sec];
+    saveStudied(studied);
+    updateProgress();
+  };
+  updateProgress();
+
+  // --- INTERACTIVE MCQs ---
+  var mcqAnswered = 0, mcqCorrect = 0;
+
+  document.querySelectorAll('.mcq-options li').forEach(function(li) {
+    li.addEventListener('click', function() {
+      var mcq = li.closest('.mcq');
+      if (mcq.classList.contains('revealed')) return;
+      mcq.querySelectorAll('.mcq-options li').forEach(function(s) { s.classList.remove('selected'); });
+      li.classList.add('selected');
+    });
+  });
+
+  window.revealMCQ = function(btn) {
+    var mcq = btn.closest('.mcq');
+    if (mcq.classList.contains('revealed')) return;
+    var selected = mcq.querySelector('.mcq-options li.selected');
+    if (!selected) {
+      btn.style.borderColor = 'var(--accent)';
+      btn.textContent = 'Select an answer first';
+      setTimeout(function() {
+        btn.style.borderColor = '';
+        btn.textContent = 'Reveal Answer';
+      }, 1500);
+      return;
+    }
+    mcq.classList.add('revealed');
+    mcqAnswered++;
+    if (selected.classList.contains('correct')) mcqCorrect++;
+    updateMCQScore();
+  };
+
+  function updateMCQScore() {
+    if (mcqAnswered === 0) return;
+    var el = document.getElementById('mcqScore');
+    el.classList.add('visible');
+    document.getElementById('scoreNum').textContent = mcqCorrect + '/' + mcqAnswered;
+  }
+
+  window.resetMCQs = function() {
+    mcqAnswered = 0;
+    mcqCorrect = 0;
+    document.querySelectorAll('.mcq').forEach(function(m) {
+      m.classList.remove('revealed');
+      m.querySelectorAll('.mcq-options li').forEach(function(l) { l.classList.remove('selected'); });
+    });
+    document.getElementById('mcqScore').classList.remove('visible');
+  };
+
+  // --- SEARCH ---
+  var searchIndex = [];
+  sections.forEach(function(sec) {
+    var title = '';
+    var h2 = sec.querySelector('h2');
+    if (h2) title = h2.textContent;
+    var topics = sec.querySelectorAll('.topic');
+    topics.forEach(function(t) {
+      var h3 = t.querySelector('h3');
+      var topicTitle = h3 ? h3.textContent : '';
+      var text = t.textContent.substring(0, 300);
+      searchIndex.push({ section: sec.id, sectionTitle: title, topic: topicTitle, text: text, el: t });
+    });
+  });
+
+  window.openSearch = function() {
+    var overlay = document.getElementById('searchOverlay');
+    overlay.classList.add('open');
+    setTimeout(function() { document.getElementById('searchInput').focus(); }, 100);
+  };
+  window.closeSearch = function() {
+    document.getElementById('searchOverlay').classList.remove('open');
+    document.getElementById('searchInput').value = '';
+    document.getElementById('searchResults').innerHTML = '<div class="search-empty">Start typing to search across all sessions...</div>';
+  };
+
+  document.addEventListener('keydown', function(e) {
+    if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
+      e.preventDefault();
+      var overlay = document.getElementById('searchOverlay');
+      if (overlay.classList.contains('open')) closeSearch();
+      else openSearch();
+    }
+    if (e.key === 'Escape') closeSearch();
+  });
+
+  document.getElementById('searchInput').addEventListener('input', function(e) {
+    var q = e.target.value.trim().toLowerCase();
+    var results = document.getElementById('searchResults');
+    if (q.length < 2) {
+      results.innerHTML = '<div class="search-empty">Start typing to search across all sessions...</div>';
+      return;
+    }
+    var matches = searchIndex.filter(function(item) {
+      return item.topic.toLowerCase().includes(q) || item.text.toLowerCase().includes(q) || item.sectionTitle.toLowerCase().includes(q);
+    });
+    if (matches.length === 0) {
+      results.innerHTML = '<div class="search-empty">No results for "' + q + '"</div>';
+      return;
+    }
+    var html = '';
+    matches.slice(0, 12).forEach(function(m) {
+      var preview = m.text.substring(0, 120);
+      var re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+      var highlighted = preview.replace(re, '<mark>$1</mark>');
+      html += '<a class="search-result-item" href="#' + m.section + '" onclick="closeSearch()">' +
+        '<div class="result-session">' + m.section.toUpperCase() + ' · ' + m.sectionTitle + '</div>' +
+        '<div class="result-title">' + m.topic + '</div>' +
+        '<div class="result-preview">' + highlighted + '...</div></a>';
+    });
+    results.innerHTML = html;
+  });
+})();
+</script>
+
+</body>
+</html>
